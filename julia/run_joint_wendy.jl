@@ -23,7 +23,7 @@ function usage()
         "usage: julia --project=julia julia/run_joint_wendy.jl BUNDLE [BUNDLE ...] " *
         "[--solver=irls|weak_nll|wls] [--d-eff-mode=none|data_estimated] [--output=FILE] " *
         "[--result-name=joint-result.json] [--kmax=20] [--radius-min=6] [--bump-power=10] " *
-        "[--max-outer=30] [--iterations=500] [--time-limit=600] [--blas-threads=1] [--evaluate-only]",
+        "[--max-outer=30] [--iterations=500] [--time-limit=600] [--blas-threads=1] [--evaluate-only] [--bias-correction]",
     )
 end
 
@@ -48,8 +48,8 @@ function parse_cli(arguments)
     flags = Set{String}()
     for argument in arguments
         startswith(argument, "--") || continue
-        if argument == "--evaluate-only"
-            push!(flags, "evaluate-only")
+        if argument in ("--evaluate-only", "--bias-correction")
+            push!(flags, argument[3:end])
             continue
         end
         pieces = split(argument[3:end], "="; limit=2)
@@ -150,7 +150,7 @@ function run_bundle(bundle, options, flags, ignored)
     build_seconds = @elapsed problem = build_problem(
         spec, family, noise_model, times, trajectories;
         kmax=parse(Int, options["kmax"]), radius_min=parse(Int, options["radius-min"]),
-        power=parse(Int, options["bump-power"]), exponent_mode=mode,
+        power=parse(Int, options["bump-power"]), exponent_mode=mode, bias_correction="bias-correction" in flags,
     )
     Q = problem.model.quotient
     P = parameter_count(problem.model)
@@ -262,4 +262,4 @@ function main(arguments=ARGS)
     failures == 0 || exit(1)
 end
 
-main()
+abspath(PROGRAM_FILE) == (@__FILE__) && main()

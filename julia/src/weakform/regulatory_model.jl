@@ -31,10 +31,12 @@ struct RegulatoryWeakModel
     node_local::Vector{Int}
     max_neighbors::Int
     max_parameters::Int
+    variance::Vector{Float64}
+    smoothing::Vector{GaussianHill}
 end
 
 function RegulatoryWeakModel(spec::RegulatorySpec, family::AbstractString, noise_model::AbstractString;
-        exponent::AbstractVector{<:Real}=spec.hill_exponent)
+        exponent::AbstractVector{<:Real}=spec.hill_exponent, correction_sigma=nothing)
     family in ("hill", "ramp") || error("family must be hill or ramp")
     noise_model in ("normal", "lognormal") || error("noise_model must be normal or lognormal")
     Q = GaugeQuotient(spec)
@@ -72,17 +74,33 @@ function RegulatoryWeakModel(spec::RegulatorySpec, family::AbstractString, noise
             edge_neighbor[edge] = findfirst(==(spec.sources[edge]), list)
         end
     end
+    variance = Float64[]
+    smoothing = GaussianHill[]
+    if !isnothing(correction_sigma)
+        family == "hill" && noise_model == "lognormal" ||
+            error("bias correction requires a Hill model with lognormal noise")
+        length(correction_sigma) == n && all(x -> isfinite(x) && x >= 0, correction_sigma) ||
+            error("expected one finite, nonnegative noise scale per state")
+        for edges in incoming
+            allunique(spec.sources[edges]) ||
+                error("Gaussian factorization requires distinct sources within each target")
+        end
+        variance = Float64.(correction_sigma).^2
+        rule = gaussian_rule()
+        smoothing = [GaussianHill(exponent[e] * correction_sigma[spec.sources[e]], rule) for e in 1:E]
+    end
     RegulatoryWeakModel(
         spec, Q, Symbol(family), noise_model == "lognormal", Float64.(exponent),
         [log(spec.gamma[spec.sources[edge]]) for edge in 1:E], Float64.(spec.ramp_width),
         copy(spec.activating), Float64.(spec.gamma), incoming, neighbors, parameters,
         edge_neighbor, edge_gap_local, edge_threshold_local, node_local,
-        maximum(length, neighbors), maximum(length, parameters),
+        maximum(length, neighbors), maximum(length, parameters), variance, smoothing,
     )
 end
 
 with_exponent(model::RegulatoryWeakModel, exponent::AbstractVector{<:Real}) = RegulatoryWeakModel(
-    model.spec, String(model.family), model.lognormal ? "lognormal" : "normal"; exponent=exponent)
+    model.spec, String(model.family), model.lognormal ? "lognormal" : "normal"; exponent=exponent,
+    correction_sigma=isempty(model.variance) ? nothing : sqrt.(model.variance))
 
 state_count(model::RegulatoryWeakModel) = length(model.spec.node_names)
 parameter_count(model::RegulatoryWeakModel) = model.quotient.parameter_count
@@ -163,6 +181,16 @@ only `F` and `Fu` are computed (all that a frozen-covariance step needs).
 """
 function pointwise!(buffers::PointwiseBuffers, model::RegulatoryWeakModel, Y::AbstractMatrix{Float64},
         u::AbstractVector{Float64}; first_state::Bool=true, second::Bool=true)
+    if isempty(model.variance)
+        production_pass!(buffers, model, Y, u, first_state, second, Val(:original))
+    else
+        production_pass!(buffers, model, Y, u, first_state, second, Val(:tilted))
+        production_pass!(buffers, model, Y, u, first_state, second, Val(:smoothed))
+    end
+end
+
+function production_pass!(buffers, model, Y, u, first_state, second, ::Val{mode}) where {mode}
+    subtract = mode === :smoothed
     Q = model.quotient
     M = size(Y, 1)
     n = state_count(model)
@@ -182,45 +210,62 @@ function pointwise!(buffers::PointwiseBuffers, model::RegulatoryWeakModel, Y::Ab
             factor_position[factor] = position
         end
         log_scale = Q.node_slot[node] > 0 ? u[Q.node_slot[node]] : 0.0
+        v = mode === :original ? 0.0 : model.variance[node]
         for m in 1:M
             for edge in edges
-                s[edge], s_y[edge], s_t[edge], s_yt[edge] =
-                    edge_fraction(model, edge, Y[m, model.spec.sources[edge]], u[threshold_slot(Q, edge)])
+                j = model.spec.sources[edge]
+                y = Y[m, j] + (j == node ? v : 0.0)
+                t = u[threshold_slot(Q, edge)]
+                if subtract
+                    d = model.activating[edge] ? model.exponent[edge] : -model.exponent[edge]
+                    z = d * (y - t + model.log_gamma_source[edge])
+                    s[edge], s_y[edge], s_t[edge], s_yt[edge] = smooth_fraction(model.smoothing[edge], z, d)
+                else
+                    s[edge], s_y[edge], s_t[edge], s_yt[edge] = edge_fraction(model, edge, y, t)
+                end
             end
             fill!(phi, 1.0)
             for edge in edges
                 phi[factor_position[Q.edge_factor[edge]]] += gap[edge] * s[edge]
             end
             production = exp(log_scale) * prod(phi)
-            omega = model.lognormal ? exp(-Y[m, node]) : 1.0
+            omega = model.lognormal ? exp(-Y[m, node] - v/2) : 1.0
             scaled = omega * production
-            F[m, node] = model.lognormal ? -model.gamma[node] + scaled : -model.gamma[node] * Y[m, node] + production
-
-            # parameter derivatives
-            for aa in 1:model.max_parameters
-                Fu[m, node, aa] = 0.0
+            if subtract
+                scaled = -scaled
+                F[m, node] += scaled
+            else
+                mode === :tilted && (scaled *= 2)
+                F[m, node] = model.lognormal ? -model.gamma[node] + scaled : -model.gamma[node] * Y[m, node] + production
+                for aa in 1:model.max_parameters
+                    Fu[m, node, aa] = 0.0
+                end
             end
-            model.node_local[node] > 0 && (Fu[m, node, model.node_local[node]] = scaled)
+            model.node_local[node] > 0 && (Fu[m, node, model.node_local[node]] += scaled)
             for edge in edges
                 ratio = scaled / phi[factor_position[Q.edge_factor[edge]]] * gap[edge]
-                Fu[m, node, model.edge_gap_local[edge]] = ratio * s[edge]
-                Fu[m, node, model.edge_threshold_local[edge]] = ratio * s_t[edge]
+                Fu[m, node, model.edge_gap_local[edge]] += ratio * s[edge]
+                Fu[m, node, model.edge_threshold_local[edge]] += ratio * s_t[edge]
             end
             first_state || continue
 
             # state derivatives; base[jj] is the part not proportional to P_i
-            for jj in 1:model.max_neighbors
-                Jy[m, node, jj] = 0.0
+            if !subtract
+                for jj in 1:model.max_neighbors
+                    Jy[m, node, jj] = 0.0
+                end
             end
-            Jy[m, node, 1] = model.lognormal ? -scaled : -model.gamma[node]
+            Jy[m, node, 1] += model.lognormal ? -scaled : -model.gamma[node]
             for edge in edges
                 ratio = scaled / phi[factor_position[Q.edge_factor[edge]]] * gap[edge]
                 Jy[m, node, model.edge_neighbor[edge]] += ratio * s_y[edge]
             end
             second || continue
 
-            for jj in 1:model.max_neighbors, aa in 1:model.max_parameters
-                Jyu[m, node, jj, aa] = 0.0
+            if !subtract
+                for jj in 1:model.max_neighbors, aa in 1:model.max_parameters
+                    Jyu[m, node, jj, aa] = 0.0
+                end
             end
             # d/da_i: every term of Jy except -gamma_i (normal noise) is proportional to P_i
             if model.node_local[node] > 0
@@ -262,6 +307,7 @@ and the bridge's `build_rhs` in `(log L, log(U - L), log T)` coordinates.  Used 
 to check the analytic derivatives with ForwardDiff.
 """
 function reference_rhs(model::RegulatoryWeakModel)
+    isempty(model.variance) || error("reference_rhs is for the uncorrected field")
     spec = model.spec
     reference_spec = RegulatorySpec(spec.node_names, spec.sources, spec.targets, spec.activating, spec.logic,
         spec.gamma, model.exponent, spec.ramp_width)

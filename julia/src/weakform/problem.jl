@@ -135,12 +135,16 @@ end
 Build the joint problem.  `times` holds one time vector per trajectory (a common grid is
 repeated by the caller).  `exponent_mode` is `:none` (fit with the bundle's exponents) or
 `:data_estimated` (`d_eff` from the data-estimated noise of each edge's source).
+For Hill models with lognormal errors, bias_correction uses a shifted Gaussian
+average in both the weak residual and its linearization at fixed noise scales.
+It requires the original exponents and distinct sources within each target.
 """
 function build_problem(spec::RegulatorySpec, family::AbstractString, noise_model::AbstractString,
         times::AbstractVector{<:AbstractVector{<:Real}}, trajectories::AbstractVector{<:AbstractMatrix{<:Real}};
-        kmax::Int=20, radius_min::Int=6, power::Int=10, exponent_mode::Symbol=:none,
+        kmax::Int=20, radius_min::Int=6, power::Int=10, exponent_mode::Symbol=:none, bias_correction::Bool=false,
         sigma::Union{Nothing,AbstractVector{<:Real}}=nothing,
         lower::Union{Nothing,AbstractVector{<:Real}}=nothing, upper::Union{Nothing,AbstractVector{<:Real}}=nothing)
+    radius_min >= 1 || error("radius_min must be positive")
     isempty(trajectories) && error("at least one trajectory is required")
     length(times) == length(trajectories) || error("one time vector per trajectory is required")
     exponent_mode in (:none, :data_estimated) || error("exponent mode must be none or data_estimated")
@@ -178,7 +182,9 @@ function build_problem(spec::RegulatorySpec, family::AbstractString, noise_model
             exponent[edge] = effective_exponent(exponent[edge], relative)
         end
     end
-    model = RegulatoryWeakModel(spec, family, noise_model; exponent=exponent)
+    bias_correction && exponent_mode != :none && error("use the original exponents with bias correction")
+    model = RegulatoryWeakModel(spec, family, noise_model; exponent=exponent,
+        correction_sigma=bias_correction ? sigma_used : nothing)
     P = parameter_count(model)
     default_lower, default_upper = default_bounds(model.quotient)
     problem = WeakProblem(
@@ -186,7 +192,7 @@ function build_problem(spec::RegulatorySpec, family::AbstractString, noise_model
         isnothing(lower) ? default_lower : Float64.(lower), isnothing(upper) ? default_upper : Float64.(upper),
         Dict{Tuple{Int,Int},BlockWork}(),
         Dict{String,Any}("kmax" => kmax, "radius_min" => radius_min, "bump_power" => power,
-            "exponent_mode" => String(exponent_mode), "sigma_source" => isnothing(sigma) ? "data_estimated" : "given"),
+            "bias_correction" => bias_correction, "exponent_mode" => String(exponent_mode), "sigma_source" => isnothing(sigma) ? "data_estimated" : "given"),
     )
     length(problem.lower) == P == length(problem.upper) || error("bounds must have $P entries")
     problem

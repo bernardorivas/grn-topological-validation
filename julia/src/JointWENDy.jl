@@ -18,6 +18,7 @@ using Statistics: mean
 using ..RegulatoryWENDyBridge: RegulatorySpec, build_rhs
 
 include(joinpath(@__DIR__, "weakform", "quotient.jl"))
+include(joinpath(@__DIR__, "weakform", "gaussian.jl"))
 include(joinpath(@__DIR__, "weakform", "regulatory_model.jl"))
 include(joinpath(@__DIR__, "weakform", "test_functions.jl"))
 include(joinpath(@__DIR__, "weakform", "noise.jl"))
