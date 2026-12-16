@@ -17,7 +17,7 @@ The first command checks run counts, repeated observations and screening outcome
 
 ## Install the optional solvers
 
-Use the same Python environment as the notebooks. The full installation requires Git, a C++ build toolchain for DSGRN, PyTorch, and Julia on the command path. The two DSGRN packages are pinned by commit in [requirements-fit.txt](requirements-fit.txt). The Julia [project](julia/Project.toml) and [manifest](julia/Manifest.toml) specify the FastLS and JointWENDy environment.
+Use the same Python environment as the notebooks. Install Julia on the command path. The [solver requirements](requirements-fit.txt) install PyTorch and build DSGRN from [commit 0dd438c](https://github.com/bernardorivas/DSGRN/tree/0dd438c5aa97c2a5dd7767bac271c5c086a54c0f). Install Git and a C++ compiler before building. The companion calls `DSGRN.Blowup.ConleyMorseGraph` with `level=3` and the default transition rules. The PyPI release with the same version number uses different rules. The Julia [project](julia/Project.toml) and [manifest](julia/Manifest.toml) specify the FastLS and JointWENDy environment.
 
 ```sh
 python -m pip install -r requirements-fit.txt
@@ -25,7 +25,7 @@ julia --project=julia -e 'using Pkg; Pkg.instantiate()'
 python -m companion.verify --regions
 ```
 
-The last command maps each saved kinetic estimate back to a DSGRN region. It also recomputes synthetic graph recovery and log errors. The EMT region indices use the full graph. To check the 19 numerical Hill equilibria at the three EMT generating points and the grounded wall inventory, run `python -c 'from companion.emt_checks import check_model; check_model()'`. The optional `python -m companion.anchors` repeats the longer trajectory checks from notebook 18.
+The last command maps each saved kinetic estimate back to a DSGRN region. It also recomputes synthetic graph recovery and log errors. For EMT it checks all region indices in the full parameter graph and recomputes the generating and fitted graphs for a contrast 1 example. To check the 19 numerical Hill equilibria at the three EMT generating points and the grounded wall inventory, run `python -c 'from companion.emt_checks import check_model; check_model()'`. The optional `python -m companion.anchors` repeats the longer trajectory checks from notebook 18.
 
 The toggle refit was tested with Python 3.12, NumPy 2.5.5, SciPy 1.18.1 and PyTorch 2.15.0. The Julia manifest records Julia 1.13.4. The toggle refit used Julia 1.13.5. Solver paths, time limits, floating-point arithmetic and library versions can change individual optima. Pinning the random seed alone does not guarantee identical results.
 

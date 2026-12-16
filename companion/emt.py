@@ -5,6 +5,7 @@ from __future__ import annotations
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from dataclasses import dataclass
 from functools import lru_cache
+from itertools import repeat
 import json
 from pathlib import Path
 import threading
@@ -410,21 +411,22 @@ def fit_task(task):
     return f"{cell.label()} {kind}: {seconds:.0f} s, code {run.return_code}"
 
 
-MORSE = TMP / "morse"
+MORSE = TMP / "morse-level3"
 
 
-def morse_worker(region):
-    path = MORSE / f"{region}.json"
+def morse_worker(region, directory=None):
+    # Spawned workers must use the parent process's selected graph directory.
+    directory = MORSE if directory is None else directory
+    path = directory / f"{region}.json"
     if path.exists():
         return region
-    import DSGRN_utils
-    from topological_validation.dsgrn_backend import canonical_morse_signature
+    from topological_validation.dsgrn_backend import canonical_morse_signature, conley_morse_graph
     from topological_validation.emt_phenotypes import attractor_phenotypes, phenotype_counts
 
     started = perf_counter()
     b = backend()
     parameter = b.parameter_graph.parameter(region)
-    graph, stg, graded = DSGRN_utils.ConleyMorseGraph(parameter=parameter)
+    graph, stg, graded = conley_morse_graph(parameter)
     records = attractor_phenotypes(parameter, b.network, graph, stg, graded)
     info = {
         "region": region,
@@ -434,7 +436,7 @@ def morse_worker(region):
         "phenotypes": phenotype_counts(records),
         "seconds": perf_counter() - started,
     }
-    MORSE.mkdir(parents=True, exist_ok=True)
+    directory.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix(".tmp")
     temporary.write_text(json.dumps(info) + "\n")
     temporary.replace(path)
@@ -442,13 +444,13 @@ def morse_worker(region):
 
 
 @lru_cache(maxsize=None)
-def _morse_file(region):
-    return json.loads((MORSE / f"{region}.json").read_text())
+def _morse_file(directory, region):
+    return json.loads((directory / f"{region}.json").read_text())
 
 
 def morse_info(region):
     """Cached Morse graph record of a region, or None when not computed yet."""
-    return _morse_file(region) if region is not None and (MORSE / f"{region}.json").exists() else None
+    return _morse_file(MORSE, region) if region is not None and (MORSE / f"{region}.json").exists() else None
 
 
 def ensure_morse(regions, workers):
@@ -458,7 +460,7 @@ def ensure_morse(regions, workers):
     started = perf_counter()
     print(f"[{strftime('%H:%M:%S')}] {len(missing)} Morse graphs", flush=True)
     with ProcessPoolExecutor(max_workers=min(workers, len(missing))) as pool:
-        for k, _ in enumerate(pool.map(morse_worker, missing)):
+        for k, _ in enumerate(pool.map(morse_worker, missing, repeat(MORSE))):
             if (k + 1) % 20 == 0:
                 print(f"[{strftime('%H:%M:%S')}]   {k + 1}/{len(missing)}", flush=True)
     log_timing(
@@ -570,7 +572,7 @@ def contrast_margins(q):
 
 
 def signature_sides(q, q_truth, covariance):
-    """The 21 signature walls of the grounded region, each one resolved (|Wald z| at least 3) on the side of the
+    """The 22 signature walls of the grounded region, each one resolved (|Wald z| at least 3) on the side of the
     truth, resolved on the wrong side, or unresolved."""
     changing = set(signature_wall_labels()[1])
     grounded = int(backend().region_index(truth_point("grounded")))

@@ -14,7 +14,7 @@ from topological_validation.parameterization import LUTParameterization
 
 def synthetic_hits(key):
     """Try successive exponents until the sampled traces cover the predicted attracting cells."""
-    import DSGRN_utils
+    from topological_validation.dsgrn_backend import conley_morse_graph
 
     backend = synthetic.backend_of(key)
     model, point = backend.model, backend.template
@@ -24,7 +24,7 @@ def synthetic_hits(key):
     d_rule = np.log(19.0) / np.log(min(ratios))
     parameter = backend.parameter_graph.parameter(region)
     # attracting Morse nodes and their cells
-    morse_graph, stg, graded = DSGRN_utils.ConleyMorseGraph(parameter=parameter)
+    morse_graph, stg, graded = conley_morse_graph(parameter)
     cc = stg.cubical_complex
     cells_of = {}
     for cell in stg.digraph.vertices():

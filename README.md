@@ -23,6 +23,8 @@ Choose the Python kernel from this environment. Run all cells to analyze the [sa
 
 The three introductions use the same four toggle trajectories at 5% noise with seed 7.
 
+Graph computations use the level-3 cubical blowup with the default transition rules in [faster-dsgrn at 0dd438c](https://github.com/bernardorivas/DSGRN/tree/0dd438c5aa97c2a5dd7767bac271c5c086a54c0f). The version number alone does not identify these transition rules. Use the [pinned dependency](requirements-fit.txt) when recomputing graphs. We retain all Morse vertices, including those with zero Conley ranks in every degree.
+
 | Notebook | Calculation |
 | --- | --- |
 | [01. Nonlinear least squares](01_least_squares.ipynb) | Integrate from fitted initial states and recompute the log residual sum of squares. |
@@ -54,5 +56,7 @@ The three introductions use the same four toggle trajectories at 5% noise with s
 **Recovery** compares a point estimate with the generating model. **Acceptance** requires three further checks. The fit must pass the residual and convergence gate. Every fitted threshold must lie strictly between the 1st and 99th percentiles of its regulator, using fitted concentrations for hidden species. Finally, the walk must finish within 60 regions with a single labeled graph up to isomorphism. At each region it follows mapped single reversals with signed Wald statistic below 3, evaluated at the original estimate. This is a numerical diagnostic with no general confidence guarantee.
 
 The synthetic study counts 9,805 planned outcomes, including three failed Mixed-3 jobs and 240 PINN fits scored for point recovery only. The EMT study separates 122 main LS fits, 54 fits initialized at the generating parameter and 48 JointWENDy fits. All expression values are simulated. Only the ten observation times of one schedule come from [GSE194019](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194019).
+
+In the [EMT experiment](09_emt.ipynb), 15 of 24 LS fits recover both the graph and phenotype counts under dense early sampling with Snail1 measured. Three more recover the graph while predicting an epithelial state absent from the generating system.
 
 Run `python -m companion.verify` to check the cohorts and screen outcomes. Add `--notebooks` to execute every notebook in a fresh kernel without changing the saved outputs.

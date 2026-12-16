@@ -32,6 +32,6 @@ The three [finite Hill tables](finite_hill/) preserve the recorded decimal strin
 
 ## Other records
 
-- [toggle-graphs.json](toggle-graphs.json) gives the nine threshold pairs, vertex labels and directed edges computed with DSGRN. [signature-walls.json](signature-walls.json) is the original wall survey. Combine it with [emt-extra-neighbors.json](emt-extra-neighbors.json) for the two additional EMT reversals, as in `companion.emt.signature_wall_labels`.
+- [toggle-graphs.json](toggle-graphs.json) gives the nine threshold pairs, vertex labels and directed edges computed with DSGRN. [signature-walls.json](signature-walls.json) tabulates the level-3 wall survey. Combine it with [emt-extra-neighbors.json](emt-extra-neighbors.json) for the two additional EMT reversals, as in `companion.emt.signature_wall_labels`.
 - [trajectory-checks.json](trajectory-checks.json) records the sampled generating trajectories by attracting cell set. The synthetic exponent rule is rounded for display. [emt-support.csv](emt-support.csv) records support over ten seeds for each generating threshold and schedule.
 - [pilot.csv.gz](pilot.csv.gz) contains the fixed-exponent pilot comparisons and PINN resampling outcomes. `wall_errors` stores standardized errors on eligible graph-changing comparisons. [pinn-settings.csv](pinn-settings.csv) contains 300 training trials across ten configurations.

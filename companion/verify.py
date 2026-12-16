@@ -61,9 +61,30 @@ def cohorts():
     assert fits.region_match.eq(fits.truth_region == fits.estimate_region).all()
     assert fits.phenotype_match.eq(fits.EIM == fits.truth_EIM).all()
     assert fits.joint_match.eq(fits.signature_match & fits.phenotype_match).all()
-    assert fits.groupby("method").size().to_dict() == {"LS": 122, "LS from truth": 54, "JointWENDy": 48}
+    counts = fits.groupby("method")[["signature_match", "phenotype_match", "joint_match"]]
+    assert counts.size().to_dict() == {"LS": 122, "LS from truth": 54, "JointWENDy": 48}
+    assert counts.sum().T.to_dict("list") == {
+        "LS": [43, 62, 32],
+        "LS from truth": [26, 28, 23],
+        "JointWENDy": [17, 39, 12],
+    }
     assert fits.correct.sum() == 5 and fits.wrong.sum() == 0
     print(f"{len(rows):,} synthetic outcomes, {len(fits)} EMT fits. Cohort and screening checks passed.")
+
+
+def check_emt_graphs(backend, fits):
+    """Distinguish the pinned level-3 rules from older builds with the same version number."""
+    (example,) = fits.query(
+        "point == 'contrast-1' and design == '3h' and arm == 'observed' and method == 'LS' and seed == 3"
+    ).itertuples()
+    assert not example.signature_match and example.phenotype_match
+    for region, expected in ((example.truth_region, (23, 35)), (example.estimate_region, (20, 31))):
+        graph = backend.morse_graph(region)
+        size = len(list(graph.vertices())), len(list(graph.edges()))
+        assert size == expected, (
+            f"EMT region {region} has {size} vertices and edges, expected {expected}. "
+            "Install the DSGRN revision in requirements-fit.txt and use its level-3 transition rules."
+        )
 
 
 def regions():
@@ -72,6 +93,8 @@ def regions():
     from topological_validation.identifiability import invariant_log_error
     from topological_validation.parameterization import LUTParameterization
 
+    fits = results.emt()
+    check_emt_graphs(emt.backend(), fits)
     for name, group in results.synthetic().groupby("key"):
         backend = synthetic.backend_of(name)
         codec = LUTParameterization(backend.model, backend.template)
@@ -93,10 +116,10 @@ def regions():
             assert match == r.signature_match and (fit == region) == r.region_match, cell
             assert np.isclose(invariant_log_error(backend.model, q, q0), r.invariant_log_error, rtol=1e-10)
         print(f"{name}: verified regions, graph recovery and log errors", flush=True)
-    for r in results.emt().itertuples():
+    for r in fits.itertuples():
         assert emt.backend().region_index(emt.truth_point(r.point)) == r.truth_region
         assert coordinates_region(emt.backend(), np.array(json.loads(r.q))) == r.estimate_region
-    print("EMT: verified fitted and generating regions")
+    print("EMT: verified all fitted and generating regions and the contrast 1 graph example")
 
 
 def notebooks():

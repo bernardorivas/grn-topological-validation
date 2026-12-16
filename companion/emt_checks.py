@@ -129,7 +129,7 @@ def check_model():
         assert count != 27
         changing.add(label)
         print(label, neighbors[label], count, "vertices")
-    assert (len(c.walls(base)), len(neighbors), len(changing)) == (44, 31, 21)
+    assert (len(c.walls(base)), len(neighbors), len(changing)) == (44, 31, 22)
     assert changing == set(c.signature_wall_labels()[1])
     print(
         "Grounded comparisons / mapped flips / graph changes",

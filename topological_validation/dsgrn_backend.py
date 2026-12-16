@@ -15,15 +15,21 @@ from numpy.typing import NDArray
 from .model import RegulatoryModel, RegulatoryParameters
 
 
-def _imports() -> tuple[Any, Any]:
+def _import_dsgrn() -> Any:
     try:
         import DSGRN  # type: ignore[import-untyped]
-        import DSGRN_utils  # type: ignore[import-untyped]
     except ImportError as error:  # pragma: no cover - environment-specific path
         raise RuntimeError(
-            "DSGRN and DSGRN_utils are required for the topology backend"
+            "Install requirements-fit.txt to use the DSGRN topology backend"
         ) from error
-    return DSGRN, DSGRN_utils
+    if not hasattr(getattr(DSGRN, "Blowup", None), "ConleyMorseGraphFromSTG"):
+        raise RuntimeError("Install the faster-dsgrn revision in requirements-fit.txt for the level-3 rules.")
+    return DSGRN
+
+
+def conley_morse_graph(parameter: Any) -> tuple[Any, Any, Any]:
+    """Use the level-3 cubical blowup and its standard transition rules."""
+    return _import_dsgrn().Blowup.ConleyMorseGraph(parameter=parameter, level=3)
 
 
 def canonical_morse_signature(
@@ -117,7 +123,7 @@ class DSGRNTopologyBackend:
         phenotype_by_region: Mapping[int, Hashable] | None = None,
         connection_by_region: Mapping[int, Hashable] | None = None,
     ) -> None:
-        DSGRN, _ = _imports()
+        DSGRN = _import_dsgrn()
         self.model = model
         self.template = template.copy()
         self.network = (
@@ -177,7 +183,7 @@ class DSGRNTopologyBackend:
     def region_index(
         self, parameters: RegulatoryParameters | Mapping[str, Any]
     ) -> int | None:
-        DSGRN, _ = _imports()
+        DSGRN = _import_dsgrn()
         try:
             index = int(
                 DSGRN.par_index_from_sample(self.parameter_graph, *self.matrices(parameters))
@@ -188,12 +194,9 @@ class DSGRNTopologyBackend:
 
     @lru_cache(maxsize=None)
     def morse_graph(self, region_index: int) -> Any:
-        _, DSGRN_utils = _imports()
         if not 0 <= region_index < self.parameter_graph.size():
             raise ValueError("region index is outside this parameter graph")
-        graph, _, _ = DSGRN_utils.ConleyMorseGraph(
-            parameter=self.parameter_graph.parameter(region_index)
-        )
+        graph, _, _ = conley_morse_graph(self.parameter_graph.parameter(region_index))
         return graph
 
     @lru_cache(maxsize=None)
@@ -229,7 +232,7 @@ def nonessential_backend(model: RegulatoryModel, template: RegulatoryParameters)
     blowup option of the network is the same; indices and adjacency differ.
     """
 
-    DSGRN, _ = _imports()
+    DSGRN = _import_dsgrn()
     backend = DSGRNTopologyBackend(model, template)
     spec = nonessential_spec(model.network_spec)
     backend.network = (

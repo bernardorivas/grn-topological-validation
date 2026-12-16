@@ -15,7 +15,7 @@ marker       threshold                   epithelial  mesenchymal
 An attractor is E when all four markers are on the epithelial side, M when all four are on the
 mesenchymal side, and I (intermediate) otherwise.  The ranks of the named thresholds are evaluated separately in each region.
 
-Cells are the cubical cells of ``DSGRN_utils.ConleyMorseGraph`` in the network built with
+Cells are the cubical cells of ``DSGRN.Blowup.ConleyMorseGraph`` in the network built with
 ``edge_blowup="none"``: the thresholds of a species, in increasing order, cut its axis into
 intervals ``0, 1, ..., m``.  Coordinate ``c`` with the shape bit of that axis set is the open
 interval ``c`` (above exactly ``c`` thresholds); with the bit unset it is the ``c``-th threshold itself

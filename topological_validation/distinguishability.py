@@ -27,7 +27,7 @@ from numpy.typing import ArrayLike, NDArray
 from scipy.stats import norm
 import sympy as sp
 
-from .dsgrn_backend import DSGRNTopologyBackend, _imports
+from .dsgrn_backend import DSGRNTopologyBackend, _import_dsgrn
 from .model import RegulatoryModel, RegulatoryParameters
 
 
@@ -220,7 +220,7 @@ def region_zscores(
 def coordinates_region(backend: DSGRNTopologyBackend, coordinates: ArrayLike) -> int | None:
     """DSGRN region of ``q`` without the ramp-width checks of the parameter object."""
 
-    DSGRN, _ = _imports()
+    DSGRN = _import_dsgrn()
     model = backend.model
     E = model.edge_count
     q = np.asarray(coordinates, dtype=np.float64)

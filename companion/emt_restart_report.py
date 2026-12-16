@@ -35,7 +35,7 @@ def score(workers, fresh_graphs=False):
 
     c.TMP = runs.OUT
     c.TIMING = c.TMP / "timing.jsonl"
-    c.MORSE = c.TMP / ("recomputed-morse" if fresh_graphs else "morse")
+    c.MORSE = c.TMP / ("recomputed-morse-level3" if fresh_graphs else "morse-level3")
     c.MORSE.mkdir(exist_ok=True, parents=True)
     cache = runs.DATA / "graphs.json"
     if cache.exists() and not fresh_graphs:
@@ -248,12 +248,12 @@ def score(workers, fresh_graphs=False):
     initial = runs.OUT / "pre-precision" / "graphs.json"
     if initial.exists():
         used.update(map(int, runs.read(initial)))
+        c.ensure_morse(used, workers)
     runs.write(
         directory / "graphs.json",
         {
             i: {k: c.morse_info(i)[k] for k in ("region", "signature", "phenotypes")}
             for i in sorted(used)
-            if c.morse_info(i) is not None
         },
     )
     check(directory)

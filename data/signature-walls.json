@@ -699,10 +699,10 @@
     "crossing": "Ovol2_to_TGFb up past pU",
     "graph": "M",
     "region": 3667095703741,
-    "same_signature": true,
-    "morse_nodes": 27,
+    "same_signature": false,
+    "morse_nodes": 26,
     "attractors": 7,
-    "status": "same Morse graph"
+    "status": "changes the Morse graph"
    },
    {
     "inequality": "T__9 < T__1",
@@ -802,7 +802,7 @@
     "graph": "M",
     "region": 3666641724541,
     "same_signature": false,
-    "morse_nodes": 26,
+    "morse_nodes": 25,
     "attractors": 7,
     "status": "changes the Morse graph"
    },
