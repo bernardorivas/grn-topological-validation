@@ -67,6 +67,8 @@ Omitting these filters requests a complete study. Full sweeps involve thousands 
 
 For EMT, `python -m companion.refit emt --profiles` runs the main sweep and selects wall refits from the new scores. Scoring reads all completed fits under `runs/emt/`. A partial run or changed optimum can alter the selected set. The outputs are `runs/emt/rows.json` and `runs/emt/profiles.json`. The [restart experiment](15_emt_restarts.ipynb) keeps the six original inputs fixed.
 
+For the [paired JointWENDy experiment](data/emt-bias/README.md), run `python -m companion.emt_bias verify` to check all 48 pairs from their saved parameter vectors or `python -m companion.emt_bias run` to refit both versions.
+
 ## Repeat the six EMT restarts
 
 These commands reproduce the sequence of releases, refinements and tighter integrations. The first step regenerates and checks the observation arrays against their saved hashes. The next steps use the saved wall requests, including initial states and the original minimizing paths. If array hashes differ, check the numerical environment before comparing endpoints.

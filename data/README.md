@@ -30,6 +30,8 @@ The three [finite Hill tables](finite_hill/) preserve the recorded decimal strin
 
 [emt-profiles.csv](emt-profiles.csv) records 190 constrained fits from 20 main LS fits. An improvement on any wall excludes that entire baseline from the profile-root comparison. The 61 comparisons for the six affected fits are analyzed in [emt-restart](emt-restart/). The directory contains the original requests, trial and round histories, retained endpoints, graph records, and tighter integration checks. Replacements are kept separate from the main table.
 
+[Paired JointWENDy fits](emt-bias/README.md) compare the 48 original estimates with 48 refits of the same observations using the Gaussian bias correction. The paired table stores the fitted parameters, input hashes and recovery outcomes for both versions.
+
 ## Other records
 
 - [toggle-graphs.json](toggle-graphs.json) gives the nine threshold pairs, vertex labels and directed edges computed with DSGRN. [signature-walls.json](signature-walls.json) tabulates the level-3 wall survey. Combine it with [emt-extra-neighbors.json](emt-extra-neighbors.json) for the two additional EMT reversals, as in `companion.emt.signature_wall_labels`.

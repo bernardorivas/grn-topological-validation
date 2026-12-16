@@ -50,6 +50,7 @@ Graph computations use the level-3 cubical blowup with the default transition ru
 | [16. Estimator pilot](16_estimator_pilot.ipynb) | How do the weak-form implementations compare on the pilot data? |
 | [17. PINN pilot](17_pinn_pilot.ipynb) | How sensitive are the results to training and residual resampling? |
 | [18. Generating parameters](18_generating_parameters.ipynb) | Which cells do the trajectories reach, and which thresholds do the data support? |
+| [19. JointWENDy bias correction](19_emt_bias_correction.ipynb) | Does correcting the weak residual improve the Snail1 threshold estimate and recovery of the graph and phenotype counts? |
 
 ## Reading the results
 
