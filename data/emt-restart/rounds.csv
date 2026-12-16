@@ -1,0 +1,16 @@
+point,design,arm,seed,round,starts,rss,s2,source,standard_convergence,tighter_convergence,tighter_iterations,tighter_stop,region,solves,feasible,initial_negative,precision_continuations,negative
+contrast-1,3h,hidden,1,1,8,144.49235984388724,0.010425886416327818,refine,1,0,500,maximum iterations,3640452984901,11,10,0,3,1
+contrast-1,3h,hidden,1,2,1,144.11947661396752,0.010398980923152286,refine,1,0,500,maximum iterations,3800930576101,11,11,4,0,4
+contrast-1,3h,hidden,1,3,4,143.3619100660927,0.010344318498166728,refine,1,0,500,maximum iterations,3720691660861,11,11,0,0,0
+contrast-1,3h,observed,5,1,3,169.16505007022636,0.010146656074269815,refine,1,1,12,Gauss-Newton decrement below tolerance,3774184538941,10,10,0,0,0
+contrast-1,dense-early,hidden,1,1,3,397.9878142886434,0.010106600327297377,refine,1,0,226,damping diverged (no acceptable step),3640349945101,11,11,2,0,2
+contrast-1,dense-early,hidden,1,2,2,397.96801034916336,0.010106097421193108,refine,1,0,500,maximum iterations,3640349956140,11,11,1,0,1
+contrast-1,dense-early,hidden,1,3,1,397.9577725603299,0.010105837440268415,refine,1,0,500,maximum iterations,3640349960581,11,11,0,0,0
+contrast-2,3h,hidden,0,1,2,135.29672512220114,0.009762372835139702,refine-continued,1,0,500,maximum iterations,3453412944283,9,9,1,0,1
+contrast-2,3h,hidden,0,2,1,135.20711267077445,0.009755906823780537,refine,1,1,362,"identifiable decrement below tolerance (unobserved species), objective stagnant over a window",3509013674203,9,9,2,0,2
+contrast-2,3h,hidden,0,3,2,135.20711225203434,0.009755906793566227,refine,1,1,39,"identifiable decrement below tolerance (unobserved species), objective stagnant over a window",3829968591403,9,9,0,2,0
+grounded,3h,hidden,0,1,6,135.35531290618363,0.009766600252989656,refine,1,0,500,maximum iterations,3640216782283,10,10,4,0,4
+grounded,3h,hidden,0,2,4,135.3104172329369,0.00976336079319842,refine,1,0,500,maximum iterations,3800694243163,10,10,2,0,2
+grounded,3h,hidden,0,3,2,135.3104166536966,0.009763360751403174,refine,1,1,73,"identifiable decrement below tolerance (unobserved species), objective stagnant over a window",3827440712203,10,10,0,1,0
+grounded,dense-early,hidden,1,1,7,393.8704638591181,0.010002043319005513,refine,1,0,500,maximum iterations,3640349961061,10,10,2,0,2
+grounded,dense-early,hidden,1,2,2,393.8704603046886,0.010002043228743457,refine,1,1,253,"identifiable decrement below tolerance (unobserved species), objective stagnant over a window",3667096336261,10,10,0,2,0

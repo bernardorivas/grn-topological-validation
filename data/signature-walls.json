@@ -1,0 +1,853 @@
+{
+ "toggle": {
+  "key": "toggle",
+  "region": 4,
+  "morse_nodes": 3,
+  "attractors": 2,
+  "walls": [
+   {
+    "inequality": "L__0 < T__1",
+    "z1_phase1b": 3.8325200015523144,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 5,
+    "same_signature": false,
+    "morse_nodes": 1,
+    "attractors": 1,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__1 < U__0",
+    "z1_phase1b": 3.4699025873980966,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 3,
+    "same_signature": false,
+    "morse_nodes": 1,
+    "attractors": 1,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "L__1 < T__0",
+    "z1_phase1b": 3.832520001552347,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7,
+    "same_signature": false,
+    "morse_nodes": 1,
+    "attractors": 1,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__0 < U__1",
+    "z1_phase1b": 3.4699025873980354,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 1,
+    "same_signature": false,
+    "morse_nodes": 1,
+    "attractors": 1,
+    "status": "changes the Morse graph"
+   }
+  ]
+ },
+ "repressilator": {
+  "key": "repressilator",
+  "region": 13,
+  "morse_nodes": 2,
+  "attractors": 1,
+  "walls": [
+   {
+    "inequality": "L__0 < T__1",
+    "z1_phase1b": 11.881822245211941,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 14,
+    "same_signature": false,
+    "morse_nodes": 1,
+    "attractors": 1,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__1 < U__0",
+    "z1_phase1b": 57.241382515199284,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 12,
+    "same_signature": false,
+    "morse_nodes": 1,
+    "attractors": 1,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "L__1 < T__2",
+    "z1_phase1b": 11.881822245205113,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 16,
+    "same_signature": false,
+    "morse_nodes": 1,
+    "attractors": 1,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__2 < U__1",
+    "z1_phase1b": 57.24138251519865,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 10,
+    "same_signature": false,
+    "morse_nodes": 1,
+    "attractors": 1,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "L__2 < T__0",
+    "z1_phase1b": 11.88182224522162,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 22,
+    "same_signature": false,
+    "morse_nodes": 1,
+    "attractors": 1,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__0 < U__2",
+    "z1_phase1b": 57.241382515179794,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 4,
+    "same_signature": false,
+    "morse_nodes": 1,
+    "attractors": 1,
+    "status": "changes the Morse graph"
+   }
+  ]
+ },
+ "mixed-2": {
+  "key": "mixed-2",
+  "region": 712,
+  "morse_nodes": 10,
+  "attractors": 4,
+  "walls": [
+   {
+    "inequality": "L__0 + L__1 < T__2",
+    "z1_phase1b": 0.5957388237757737,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 713,
+    "same_signature": false,
+    "morse_nodes": 9,
+    "attractors": 4,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__0 < L__1 + U__0",
+    "z1_phase1b": 0.5650806050783267,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 710,
+    "same_signature": false,
+    "morse_nodes": 8,
+    "attractors": 3,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__2 < L__0 + U__1",
+    "z1_phase1b": 1.5347984830876396,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 708,
+    "same_signature": false,
+    "morse_nodes": 9,
+    "attractors": 4,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "L__0 + U__1 < T__0",
+    "z1_phase1b": 0.6097289981776761,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 717,
+    "same_signature": false,
+    "morse_nodes": 5,
+    "attractors": 3,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__0 < U__0 + U__1",
+    "z1_phase1b": 0.8431540826653843,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "T__2 < T__0",
+    "z1_phase1b": 0.8805536388429541,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "L__2*L__3 < T__1",
+    "z1_phase1b": 2.812824948394622,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 732,
+    "same_signature": false,
+    "morse_nodes": 9,
+    "attractors": 4,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__1 < L__3*U__2",
+    "z1_phase1b": 0.9350207878067595,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 692,
+    "same_signature": false,
+    "morse_nodes": 9,
+    "attractors": 4,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "L__3*U__2 < T__3",
+    "z1_phase1b": 0.21000518400524595,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 752,
+    "same_signature": false,
+    "morse_nodes": 9,
+    "attractors": 4,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__3 < L__2*U__3",
+    "z1_phase1b": 0.15943217126047748,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 612,
+    "same_signature": false,
+    "morse_nodes": 4,
+    "attractors": 2,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__3 < U__2*U__3",
+    "z1_phase1b": 0.5420616500632282,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "T__1 < T__3",
+    "z1_phase1b": 0.35866878469234487,
+    "status": "not a facet"
+   }
+  ]
+ },
+ "mixed-3": {
+  "key": "mixed-3",
+  "region": 2472287,
+  "morse_nodes": 14,
+  "attractors": 5,
+  "walls": [
+   {
+    "inequality": "L__0*L__1*L__2 < T__0",
+    "z1_phase1b": 19.203785533172823,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "T__0 < L__1*L__2*U__0",
+    "z1_phase1b": 5.416442661019918,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 2472286,
+    "same_signature": false,
+    "morse_nodes": 13,
+    "attractors": 5,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "L__1*L__2*U__0 < T__3",
+    "z1_phase1b": 17.654987870105444,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 2472288,
+    "same_signature": false,
+    "morse_nodes": 13,
+    "attractors": 5,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "L__0*L__2*U__1 < T__0",
+    "z1_phase1b": 6.835354407012987,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 2472290,
+    "same_signature": false,
+    "morse_nodes": 10,
+    "attractors": 4,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__3 < L__2*U__0*U__1",
+    "z1_phase1b": 13.269416194668537,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 2472282,
+    "same_signature": true,
+    "morse_nodes": 14,
+    "attractors": 5,
+    "status": "same Morse graph"
+   },
+   {
+    "inequality": "T__3 < L__0*L__1*U__2",
+    "z1_phase1b": 4.873159174966629,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 2472268,
+    "same_signature": true,
+    "morse_nodes": 14,
+    "attractors": 5,
+    "status": "same Morse graph"
+   },
+   {
+    "inequality": "T__3 < L__1*U__0*U__2",
+    "z1_phase1b": 80.90371203045122,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "T__3 < L__0*U__1*U__2",
+    "z1_phase1b": 13.81433500876378,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "T__3 < U__0*U__1*U__2",
+    "z1_phase1b": 61.565107143338324,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "T__0 < T__3",
+    "z1_phase1b": 11.726001382095362,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "L__3*L__4 < T__4",
+    "z1_phase1b": 0.0,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "L__4*U__3 < T__4",
+    "z1_phase1b": 0.0,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 2472437,
+    "same_signature": false,
+    "morse_nodes": 10,
+    "attractors": 4,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__1 < L__3*U__4",
+    "z1_phase1b": 23.207590009250755,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 2471237,
+    "same_signature": false,
+    "morse_nodes": 14,
+    "attractors": 5,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "L__3*U__4 < T__5",
+    "z1_phase1b": 28.790664425980967,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 2473637,
+    "same_signature": false,
+    "morse_nodes": 13,
+    "attractors": 5,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__5 < U__3*U__4",
+    "z1_phase1b": 29.660236539531073,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 2469737,
+    "same_signature": false,
+    "morse_nodes": 15,
+    "attractors": 6,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__4 < T__1",
+    "z1_phase1b": 0.0,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 1872287,
+    "same_signature": true,
+    "morse_nodes": 14,
+    "attractors": 5,
+    "status": "same Morse graph"
+   },
+   {
+    "inequality": "T__1 < T__5",
+    "z1_phase1b": 47.250764761977685,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "L__5*L__6 < T__6",
+    "z1_phase1b": 0.0,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "L__6*U__5 < T__6",
+    "z1_phase1b": 0.0,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 2479787,
+    "same_signature": false,
+    "morse_nodes": 8,
+    "attractors": 3,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__6 < L__5*U__6",
+    "z1_phase1b": 0.0,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 2449787,
+    "same_signature": false,
+    "morse_nodes": 12,
+    "attractors": 4,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "L__5*U__6 < T__2",
+    "z1_phase1b": 9.393724699418495,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 2509787,
+    "same_signature": false,
+    "morse_nodes": 15,
+    "attractors": 6,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__2 < U__5*U__6",
+    "z1_phase1b": 38.732205363056295,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 2427287,
+    "same_signature": false,
+    "morse_nodes": 9,
+    "attractors": 4,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__6 < T__2",
+    "z1_phase1b": 0.0,
+    "status": "not a facet"
+   }
+  ]
+ },
+ "emt": {
+  "key": "emt",
+  "region": 7314075446,
+  "morse_nodes": 27,
+  "attractors": 7,
+  "walls": [
+   {
+    "inequality": "L__0*L__1 < T__6",
+    "z1_phase1b": 2.304474688492065,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "L__1*U__0 < T__6",
+    "z1_phase1b": 0.7621055253359551,
+    "crossing": "TGFb_to_Snail1 down past pUL",
+    "graph": "M",
+    "region": 3667096541342,
+    "same_signature": true,
+    "morse_nodes": 27,
+    "attractors": 7,
+    "status": "same Morse graph"
+   },
+   {
+    "inequality": "L__0*U__1 < T__6",
+    "z1_phase1b": 0.8102540213111113,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "T__6 < U__0*U__1",
+    "z1_phase1b": 0.7360696995839248,
+    "crossing": "TGFb_to_Snail1 up past pUU",
+    "graph": "M",
+    "region": 3667096541340,
+    "same_signature": false,
+    "morse_nodes": 19,
+    "attractors": 6,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "L__2*L__3 < T__0",
+    "z1_phase1b": 1.0469972938791414,
+    "crossing": "miR200_to_TGFb down past pLL",
+    "graph": "M",
+    "region": 3667096541347,
+    "same_signature": false,
+    "morse_nodes": 19,
+    "attractors": 6,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__0 < L__3*U__2",
+    "z1_phase1b": 1.0652220997862363,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7314075444,
+    "same_signature": false,
+    "morse_nodes": 18,
+    "attractors": 5,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "L__3*U__2 < T__8",
+    "z1_phase1b": 8.282320586483541,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7314075448,
+    "same_signature": false,
+    "morse_nodes": 16,
+    "attractors": 5,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__0 < L__2*U__3",
+    "z1_phase1b": 1.0406095096949335,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7314075442,
+    "same_signature": false,
+    "morse_nodes": 29,
+    "attractors": 7,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "L__2*U__3 < T__8",
+    "z1_phase1b": 8.681671517946238,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7314075450,
+    "same_signature": true,
+    "morse_nodes": 27,
+    "attractors": 7,
+    "status": "same Morse graph"
+   },
+   {
+    "inequality": "T__8 < U__2*U__3",
+    "z1_phase1b": 10.339233012740292,
+    "crossing": "miR200_to_Zeb1 up past pUU",
+    "graph": "M",
+    "region": 3667096541305,
+    "same_signature": false,
+    "morse_nodes": 17,
+    "attractors": 5,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__0 < T__8",
+    "z1_phase1b": 2.126184375429906,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "L__4*L__5*L__6 < T__10",
+    "z1_phase1b": 0.18415043241715,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "T__4 < L__4*L__5*U__6",
+    "z1_phase1b": 0.04748351114004458,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7314075432,
+    "same_signature": true,
+    "morse_nodes": 27,
+    "attractors": 7,
+    "status": "same Morse graph"
+   },
+   {
+    "inequality": "L__4*L__5*U__6 < T__2",
+    "z1_phase1b": 0.06788324339833397,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7314075460,
+    "same_signature": true,
+    "morse_nodes": 27,
+    "attractors": 7,
+    "status": "same Morse graph"
+   },
+   {
+    "inequality": "L__5*L__6*U__4 < T__10",
+    "z1_phase1b": 0.19409684475254446,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7314075516,
+    "same_signature": false,
+    "morse_nodes": 23,
+    "attractors": 6,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__2 < L__5*U__4*U__6",
+    "z1_phase1b": 1.004829971703214,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7314075222,
+    "same_signature": true,
+    "morse_nodes": 27,
+    "attractors": 7,
+    "status": "same Morse graph"
+   },
+   {
+    "inequality": "T__4 < L__4*L__6*U__5",
+    "z1_phase1b": 0.11515783374567515,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7314074676,
+    "same_signature": true,
+    "morse_nodes": 27,
+    "attractors": 7,
+    "status": "same Morse graph"
+   },
+   {
+    "inequality": "L__4*L__6*U__5 < T__2",
+    "z1_phase1b": 0.8030426333359814,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7314076118,
+    "same_signature": false,
+    "morse_nodes": 18,
+    "attractors": 5,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__2 < L__4*U__5*U__6",
+    "z1_phase1b": 12.947314043551863,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7314072464,
+    "same_signature": false,
+    "morse_nodes": 19,
+    "attractors": 6,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__2 < L__6*U__4*U__5",
+    "z1_phase1b": 0.08587238176187977,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7314067242,
+    "same_signature": true,
+    "morse_nodes": 27,
+    "attractors": 7,
+    "status": "same Morse graph"
+   },
+   {
+    "inequality": "T__2 < U__4*U__5*U__6",
+    "z1_phase1b": 0.4615902325959365,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "T__10 < T__11",
+    "z1_phase1b": 0.04760416701199321,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7634321078,
+    "same_signature": false,
+    "morse_nodes": 27,
+    "attractors": 7,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__11 < T__4",
+    "z1_phase1b": 0.05790415427454732,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7207326902,
+    "same_signature": true,
+    "morse_nodes": 27,
+    "attractors": 7,
+    "status": "same Morse graph"
+   },
+   {
+    "inequality": "T__4 < T__2",
+    "z1_phase1b": 0.20444875540984414,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "L__7 < T__9",
+    "z1_phase1b": 6.279109308891824,
+    "crossing": "Ovol2_to_Zeb1 down past pL",
+    "graph": "M",
+    "region": 3667096960141,
+    "same_signature": false,
+    "morse_nodes": 3,
+    "attractors": 2,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__1 < U__7",
+    "z1_phase1b": 6.565484962090634,
+    "crossing": "Ovol2_to_TGFb up past pU",
+    "graph": "M",
+    "region": 3667095703741,
+    "same_signature": true,
+    "morse_nodes": 27,
+    "attractors": 7,
+    "status": "same Morse graph"
+   },
+   {
+    "inequality": "T__9 < T__1",
+    "z1_phase1b": 4.655228347553932,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 6033092918,
+    "same_signature": true,
+    "morse_nodes": 27,
+    "attractors": 7,
+    "status": "same Morse graph"
+   },
+   {
+    "inequality": "L__10*L__8*L__9 < T__7",
+    "z1_phase1b": 4.06954650980666,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "L__10*L__9*U__8 < T__7",
+    "z1_phase1b": 1.6563893157704468,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "L__8*L__9*U__10 < T__7",
+    "z1_phase1b": 7.11099983209763,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "L__9*U__10*U__8 < T__7",
+    "z1_phase1b": 1.1937426532685667,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7314100814,
+    "same_signature": false,
+    "morse_nodes": 28,
+    "attractors": 7,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__7 < L__10*L__8*U__9",
+    "z1_phase1b": 0.6149916162014754,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7313669558,
+    "same_signature": false,
+    "morse_nodes": 24,
+    "attractors": 6,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "L__10*L__8*U__9 < T__3",
+    "z1_phase1b": 1.9399658120865408,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "T__3 < L__10*U__8*U__9",
+    "z1_phase1b": 0.664820808785534,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7313339774,
+    "same_signature": false,
+    "morse_nodes": 22,
+    "attractors": 6,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "L__10*U__8*U__9 < T__12",
+    "z1_phase1b": 0.6014358073601908,
+    "crossing": "Zeb1_to_miR34a down past pUUL",
+    "graph": "M",
+    "region": 3667199566141,
+    "same_signature": false,
+    "morse_nodes": 23,
+    "attractors": 6,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__7 < L__8*U__10*U__9",
+    "z1_phase1b": 4.506344901282801,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "L__8*U__10*U__9 < T__3",
+    "z1_phase1b": 3.099238942461704,
+    "crossing": "adjacent region",
+    "graph": "graph",
+    "region": 7316942030,
+    "same_signature": false,
+    "morse_nodes": 21,
+    "attractors": 6,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__12 < U__10*U__8*U__9",
+    "z1_phase1b": 2.127238903702284,
+    "crossing": "Zeb1_to_miR34a up past pUUU",
+    "graph": "M",
+    "region": 3666641724541,
+    "same_signature": false,
+    "morse_nodes": 26,
+    "attractors": 7,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__7 < T__3",
+    "z1_phase1b": 5.9181840655344375,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "T__3 < T__12",
+    "z1_phase1b": 4.233849081441996,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "L__11*L__12 < T__5",
+    "z1_phase1b": 2.843097244640626,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "L__12*U__11 < T__5",
+    "z1_phase1b": 1.0255422457031962,
+    "status": "not a facet"
+   },
+   {
+    "inequality": "L__11*U__12 < T__5",
+    "z1_phase1b": 0.9435135395807565,
+    "crossing": "miR34a_to_Snail1 down past pLU",
+    "graph": "M",
+    "region": 3671554248541,
+    "same_signature": false,
+    "morse_nodes": 16,
+    "attractors": 5,
+    "status": "changes the Morse graph"
+   },
+   {
+    "inequality": "T__5 < U__11*U__12",
+    "z1_phase1b": 0.9212263079579641,
+    "crossing": "miR34a_to_Snail1 up past pUU",
+    "graph": "M",
+    "region": 3664867687741,
+    "same_signature": false,
+    "morse_nodes": 10,
+    "attractors": 4,
+    "status": "changes the Morse graph"
+   }
+  ]
+ }
+}

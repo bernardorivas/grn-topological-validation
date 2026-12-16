@@ -1,0 +1,4 @@
+-r requirements.txt
+torch>=2.4
+DSGRN @ git+https://github.com/bernardorivas/dsgrn.git@188b62595eceabf7fe262508377fcb09b99cc623
+

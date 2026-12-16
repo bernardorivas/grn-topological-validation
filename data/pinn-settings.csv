@@ -1,0 +1,301 @@
+key,epsilon,seed,config,estimate_region,region_match,signature_match,invariant_log_error
+mixed-2,0.05,0,A linear 2000,692,False,False,0.506490425588435
+mixed-2,0.05,0,B log 2000,692,False,False,0.49619851095573786
+mixed-2,0.05,0,C log 8000,692,False,False,0.32274067240290183
+mixed-2,0.05,0,D log 8000 physics 10,693,False,False,0.37079914264903857
+mixed-2,0.05,0,E log 8000 physics 0.1,692,False,False,0.5197264045257117
+mixed-2,0.05,0,F log 2000 + L-BFGS 1000,692,False,False,0.4943802682185201
+mixed-2,0.05,0,"G linear data 5, 4000 + L-BFGS 2000",692,False,False,0.3883710680444601
+mixed-2,0.05,0,"H log data 5, 4000 + L-BFGS 2000",692,False,False,0.3249832795171147
+mixed-2,0.05,0,"I log warm-up 3000, 3000 + L-BFGS 500",692,False,False,0.4944058661275019
+mixed-2,0.05,0,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",692,False,False,0.5258630658228372
+mixed-2,0.05,1,A linear 2000,692,False,False,0.5057417531193575
+mixed-2,0.05,1,B log 2000,692,False,False,0.49242268287307045
+mixed-2,0.05,1,C log 8000,692,False,False,0.33188951869272265
+mixed-2,0.05,1,D log 8000 physics 10,1493,False,False,1.0362597993257987
+mixed-2,0.05,1,E log 8000 physics 0.1,692,False,False,0.4967627958450336
+mixed-2,0.05,1,F log 2000 + L-BFGS 1000,692,False,False,0.49067098593206104
+mixed-2,0.05,1,"G linear data 5, 4000 + L-BFGS 2000",692,False,False,0.33206208719081864
+mixed-2,0.05,1,"H log data 5, 4000 + L-BFGS 2000",692,False,False,0.32381715391075394
+mixed-2,0.05,1,"I log warm-up 3000, 3000 + L-BFGS 500",692,False,False,0.4903673033043383
+mixed-2,0.05,1,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",692,False,False,0.5057127369523893
+mixed-2,0.05,2,A linear 2000,692,False,False,0.5508114394373734
+mixed-2,0.05,2,B log 2000,692,False,False,0.5355222692663452
+mixed-2,0.05,2,C log 8000,692,False,False,0.5751814037813093
+mixed-2,0.05,2,D log 8000 physics 10,692,False,False,0.804118029158573
+mixed-2,0.05,2,E log 8000 physics 0.1,692,False,False,0.5170325699619671
+mixed-2,0.05,2,F log 2000 + L-BFGS 1000,692,False,False,0.7946770264101009
+mixed-2,0.05,2,"G linear data 5, 4000 + L-BFGS 2000",692,False,False,0.3539704223765656
+mixed-2,0.05,2,"H log data 5, 4000 + L-BFGS 2000",692,False,False,0.3421748534066167
+mixed-2,0.05,2,"I log warm-up 3000, 3000 + L-BFGS 500",692,False,False,0.508750237029981
+mixed-2,0.05,2,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",692,False,False,0.5225303826164942
+mixed-2,0.05,3,A linear 2000,692,False,False,0.4986002763641173
+mixed-2,0.05,3,B log 2000,692,False,False,0.48997514312522195
+mixed-2,0.05,3,C log 8000,692,False,False,0.3018840638884175
+mixed-2,0.05,3,D log 8000 physics 10,693,False,False,0.7463795171197001
+mixed-2,0.05,3,E log 8000 physics 0.1,692,False,False,0.4888037209098812
+mixed-2,0.05,3,F log 2000 + L-BFGS 1000,692,False,False,0.4869236525135545
+mixed-2,0.05,3,"G linear data 5, 4000 + L-BFGS 2000",692,False,False,0.3037808233902972
+mixed-2,0.05,3,"H log data 5, 4000 + L-BFGS 2000",692,False,False,0.3030057585866275
+mixed-2,0.05,3,"I log warm-up 3000, 3000 + L-BFGS 500",692,False,False,0.486381368358646
+mixed-2,0.05,3,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",692,False,False,0.5174299133738933
+mixed-2,0.05,4,A linear 2000,692,False,False,0.49312717687797014
+mixed-2,0.05,4,B log 2000,692,False,False,0.4790923660229405
+mixed-2,0.05,4,C log 8000,692,False,False,0.38353168568008233
+mixed-2,0.05,4,D log 8000 physics 10,692,False,False,0.4223822366918395
+mixed-2,0.05,4,E log 8000 physics 0.1,692,False,False,0.38446661604244325
+mixed-2,0.05,4,F log 2000 + L-BFGS 1000,692,False,False,0.3850727028781402
+mixed-2,0.05,4,"G linear data 5, 4000 + L-BFGS 2000",713,False,False,0.24163685204394691
+mixed-2,0.05,4,"H log data 5, 4000 + L-BFGS 2000",692,False,False,0.38436308520033147
+mixed-2,0.05,4,"I log warm-up 3000, 3000 + L-BFGS 500",713,False,False,0.2097438642760766
+mixed-2,0.05,4,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",692,False,False,0.33476595055079605
+mixed-2,0.1,0,A linear 2000,693,False,False,0.6410715210804236
+mixed-2,0.1,0,B log 2000,692,False,False,0.6210151601283838
+mixed-2,0.1,0,C log 8000,692,False,False,0.6504357680395965
+mixed-2,0.1,0,D log 8000 physics 10,693,False,False,0.4113134610598981
+mixed-2,0.1,0,E log 8000 physics 0.1,693,False,False,0.6464190695959342
+mixed-2,0.1,0,F log 2000 + L-BFGS 1000,692,False,False,0.7369522852821
+mixed-2,0.1,0,"G linear data 5, 4000 + L-BFGS 2000",693,False,False,0.614098357755094
+mixed-2,0.1,0,"H log data 5, 4000 + L-BFGS 2000",692,False,False,0.6805376090654223
+mixed-2,0.1,0,"I log warm-up 3000, 3000 + L-BFGS 500",692,False,False,0.6956691225184517
+mixed-2,0.1,0,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",692,False,False,0.6768875526092157
+mixed-2,0.1,1,A linear 2000,692,False,False,0.8260172529292353
+mixed-2,0.1,1,B log 2000,692,False,False,0.8774883921456857
+mixed-2,0.1,1,C log 8000,1492,False,False,0.9731385654309566
+mixed-2,0.1,1,D log 8000 physics 10,1493,False,False,1.0732904094306221
+mixed-2,0.1,1,E log 8000 physics 0.1,692,False,False,0.4732735797549166
+mixed-2,0.1,1,F log 2000 + L-BFGS 1000,1492,False,False,0.975355169145415
+mixed-2,0.1,1,"G linear data 5, 4000 + L-BFGS 2000",692,False,False,0.3349627983372159
+mixed-2,0.1,1,"H log data 5, 4000 + L-BFGS 2000",1492,False,False,0.9499213015979329
+mixed-2,0.1,1,"I log warm-up 3000, 3000 + L-BFGS 500",692,False,False,0.9609480840441247
+mixed-2,0.1,1,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",692,False,False,0.928826313237775
+mixed-2,0.1,2,A linear 2000,693,False,False,0.4861734574131593
+mixed-2,0.1,2,B log 2000,693,False,False,0.4608314313125257
+mixed-2,0.1,2,C log 8000,692,False,False,0.36334307615449934
+mixed-2,0.1,2,D log 8000 physics 10,712,True,True,0.2965056037239433
+mixed-2,0.1,2,E log 8000 physics 0.1,693,False,False,0.371626185629337
+mixed-2,0.1,2,F log 2000 + L-BFGS 1000,693,False,False,0.37028511257359553
+mixed-2,0.1,2,"G linear data 5, 4000 + L-BFGS 2000",713,False,False,0.30068842661686035
+mixed-2,0.1,2,"H log data 5, 4000 + L-BFGS 2000",693,False,False,0.3671862228767486
+mixed-2,0.1,2,"I log warm-up 3000, 3000 + L-BFGS 500",693,False,False,0.3674319070165497
+mixed-2,0.1,2,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",693,False,False,0.3659654709451121
+mixed-2,0.1,3,A linear 2000,692,False,False,0.46503321959358335
+mixed-2,0.1,3,B log 2000,692,False,False,0.46392191946430406
+mixed-2,0.1,3,C log 8000,692,False,False,0.30413647901108454
+mixed-2,0.1,3,D log 8000 physics 10,692,False,False,0.33701900868666135
+mixed-2,0.1,3,E log 8000 physics 0.1,692,False,False,0.42171465089799787
+mixed-2,0.1,3,F log 2000 + L-BFGS 1000,692,False,False,0.44802145344061395
+mixed-2,0.1,3,"G linear data 5, 4000 + L-BFGS 2000",692,False,False,0.2940405508776406
+mixed-2,0.1,3,"H log data 5, 4000 + L-BFGS 2000",692,False,False,0.28865199987649826
+mixed-2,0.1,3,"I log warm-up 3000, 3000 + L-BFGS 500",692,False,False,0.4481587499968058
+mixed-2,0.1,3,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",692,False,False,0.5076207662630301
+mixed-2,0.1,4,A linear 2000,693,False,False,0.4230600260420798
+mixed-2,0.1,4,B log 2000,692,False,False,0.4189898582021434
+mixed-2,0.1,4,C log 8000,692,False,False,0.25084410446878747
+mixed-2,0.1,4,D log 8000 physics 10,713,False,False,0.6884651001602924
+mixed-2,0.1,4,E log 8000 physics 0.1,692,False,False,0.2116398775585263
+mixed-2,0.1,4,F log 2000 + L-BFGS 1000,713,False,False,0.22407484326276528
+mixed-2,0.1,4,"G linear data 5, 4000 + L-BFGS 2000",713,False,False,0.2344210015810776
+mixed-2,0.1,4,"H log data 5, 4000 + L-BFGS 2000",713,False,False,0.2055642906628421
+mixed-2,0.1,4,"I log warm-up 3000, 3000 + L-BFGS 500",713,False,False,0.2246655233769379
+mixed-2,0.1,4,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",713,False,False,0.24154432389757818
+repressilator,0.05,0,A linear 2000,13,True,True,0.8488254064597872
+repressilator,0.05,0,B log 2000,25,False,False,1.146581298443862
+repressilator,0.05,0,C log 8000,13,True,True,1.090187369860227
+repressilator,0.05,0,D log 8000 physics 10,21,False,False,1.61358074844681
+repressilator,0.05,0,E log 8000 physics 0.1,13,True,True,0.9291661145623157
+repressilator,0.05,0,F log 2000 + L-BFGS 1000,13,True,True,1.0471809801989134
+repressilator,0.05,0,"G linear data 5, 4000 + L-BFGS 2000",13,True,True,0.9755162297356285
+repressilator,0.05,0,"H log data 5, 4000 + L-BFGS 2000",13,True,True,0.9159435464767365
+repressilator,0.05,0,"I log warm-up 3000, 3000 + L-BFGS 500",13,True,True,0.9978518558052111
+repressilator,0.05,0,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",13,True,True,0.8936941841773677
+repressilator,0.05,1,A linear 2000,13,True,True,0.9419398052693868
+repressilator,0.05,1,B log 2000,22,False,False,1.2490935106431098
+repressilator,0.05,1,C log 8000,13,True,True,0.9966019039569793
+repressilator,0.05,1,D log 8000 physics 10,21,False,False,1.4852830785861006
+repressilator,0.05,1,E log 8000 physics 0.1,13,True,True,0.9132419556168111
+repressilator,0.05,1,F log 2000 + L-BFGS 1000,13,True,True,0.9851918215063373
+repressilator,0.05,1,"G linear data 5, 4000 + L-BFGS 2000",13,True,True,0.9687155557860851
+repressilator,0.05,1,"H log data 5, 4000 + L-BFGS 2000",13,True,True,0.9164188170229995
+repressilator,0.05,1,"I log warm-up 3000, 3000 + L-BFGS 500",13,True,True,0.9644602619309387
+repressilator,0.05,1,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",13,True,True,0.9452185204302824
+repressilator,0.05,2,A linear 2000,13,True,True,1.1514365044988406
+repressilator,0.05,2,B log 2000,23,False,False,1.2865844879771506
+repressilator,0.05,2,C log 8000,13,True,True,1.0307045130875592
+repressilator,0.05,2,D log 8000 physics 10,21,False,False,1.4912095423931202
+repressilator,0.05,2,E log 8000 physics 0.1,13,True,True,0.928624752191566
+repressilator,0.05,2,F log 2000 + L-BFGS 1000,13,True,True,1.0121905580145447
+repressilator,0.05,2,"G linear data 5, 4000 + L-BFGS 2000",13,True,True,0.9977227082906049
+repressilator,0.05,2,"H log data 5, 4000 + L-BFGS 2000",13,True,True,0.9086264483101589
+repressilator,0.05,2,"I log warm-up 3000, 3000 + L-BFGS 500",13,True,True,0.9373528455553835
+repressilator,0.05,2,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",13,True,True,0.9318398146380331
+repressilator,0.05,3,A linear 2000,13,True,True,1.000764756854239
+repressilator,0.05,3,B log 2000,26,False,False,1.2692351305187155
+repressilator,0.05,3,C log 8000,13,True,True,1.0408110565961162
+repressilator,0.05,3,D log 8000 physics 10,14,False,False,1.5841299572738559
+repressilator,0.05,3,E log 8000 physics 0.1,13,True,True,0.9245949017481971
+repressilator,0.05,3,F log 2000 + L-BFGS 1000,13,True,True,1.0481515242421091
+repressilator,0.05,3,"G linear data 5, 4000 + L-BFGS 2000",13,True,True,0.998917881191155
+repressilator,0.05,3,"H log data 5, 4000 + L-BFGS 2000",13,True,True,0.9486068880841219
+repressilator,0.05,3,"I log warm-up 3000, 3000 + L-BFGS 500",13,True,True,1.0240016886395877
+repressilator,0.05,3,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",13,True,True,0.946878764847465
+repressilator,0.05,4,A linear 2000,13,True,True,0.7480321064875177
+repressilator,0.05,4,B log 2000,26,False,False,1.1682428399001048
+repressilator,0.05,4,C log 8000,13,True,True,1.0078927022484445
+repressilator,0.05,4,D log 8000 physics 10,9,False,False,1.5902459462800647
+repressilator,0.05,4,E log 8000 physics 0.1,13,True,True,0.9020648314646502
+repressilator,0.05,4,F log 2000 + L-BFGS 1000,13,True,True,1.0293385766880143
+repressilator,0.05,4,"G linear data 5, 4000 + L-BFGS 2000",13,True,True,0.9719407455235062
+repressilator,0.05,4,"H log data 5, 4000 + L-BFGS 2000",13,True,True,0.9176286489933394
+repressilator,0.05,4,"I log warm-up 3000, 3000 + L-BFGS 500",13,True,True,1.009546812881579
+repressilator,0.05,4,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",13,True,True,0.9339202286846667
+repressilator,0.1,0,A linear 2000,13,True,True,0.8208901169791689
+repressilator,0.1,0,B log 2000,16,False,False,1.174503421828975
+repressilator,0.1,0,C log 8000,13,True,True,1.1658609442752261
+repressilator,0.1,0,D log 8000 physics 10,9,False,False,1.6948821437582942
+repressilator,0.1,0,E log 8000 physics 0.1,13,True,True,0.9389885919459883
+repressilator,0.1,0,F log 2000 + L-BFGS 1000,13,True,True,1.1394794484925124
+repressilator,0.1,0,"G linear data 5, 4000 + L-BFGS 2000",13,True,True,1.0332357941776522
+repressilator,0.1,0,"H log data 5, 4000 + L-BFGS 2000",13,True,True,0.9600388656959192
+repressilator,0.1,0,"I log warm-up 3000, 3000 + L-BFGS 500",13,True,True,1.0738990485891071
+repressilator,0.1,0,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",13,True,True,0.95759680679054
+repressilator,0.1,1,A linear 2000,13,True,True,0.8473882207936643
+repressilator,0.1,1,B log 2000,22,False,False,1.2372452510654186
+repressilator,0.1,1,C log 8000,16,False,False,1.196179119789944
+repressilator,0.1,1,D log 8000 physics 10,3,False,False,1.6426062382413271
+repressilator,0.1,1,E log 8000 physics 0.1,13,True,True,0.9584093377457126
+repressilator,0.1,1,F log 2000 + L-BFGS 1000,13,True,True,1.081342505501101
+repressilator,0.1,1,"G linear data 5, 4000 + L-BFGS 2000",13,True,True,0.9994442791518221
+repressilator,0.1,1,"H log data 5, 4000 + L-BFGS 2000",13,True,True,0.9653546768393876
+repressilator,0.1,1,"I log warm-up 3000, 3000 + L-BFGS 500",16,False,False,1.060716917480768
+repressilator,0.1,1,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",16,False,False,0.9840930535749166
+repressilator,0.1,2,A linear 2000,13,True,True,1.2124550848710949
+repressilator,0.1,2,B log 2000,22,False,False,1.3203477677994648
+repressilator,0.1,2,C log 8000,26,False,False,1.177853180615053
+repressilator,0.1,2,D log 8000 physics 10,21,False,False,1.5580589007496906
+repressilator,0.1,2,E log 8000 physics 0.1,13,True,True,0.9770184735940992
+repressilator,0.1,2,F log 2000 + L-BFGS 1000,13,True,True,1.0735305175693022
+repressilator,0.1,2,"G linear data 5, 4000 + L-BFGS 2000",13,True,True,1.0152334662910858
+repressilator,0.1,2,"H log data 5, 4000 + L-BFGS 2000",13,True,True,0.9581830833710988
+repressilator,0.1,2,"I log warm-up 3000, 3000 + L-BFGS 500",13,True,True,1.0016826306567066
+repressilator,0.1,2,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",13,True,True,0.9604834605296532
+repressilator,0.1,3,A linear 2000,13,True,True,1.2173145679838768
+repressilator,0.1,3,B log 2000,26,False,False,1.3302279202046843
+repressilator,0.1,3,C log 8000,13,True,True,1.1360453325117867
+repressilator,0.1,3,D log 8000 physics 10,14,False,False,1.5825414595410574
+repressilator,0.1,3,E log 8000 physics 0.1,13,True,True,0.9574950650003123
+repressilator,0.1,3,F log 2000 + L-BFGS 1000,13,True,True,1.1131157371103537
+repressilator,0.1,3,"G linear data 5, 4000 + L-BFGS 2000",13,True,True,1.0469897066370175
+repressilator,0.1,3,"H log data 5, 4000 + L-BFGS 2000",13,True,True,0.9967481602155959
+repressilator,0.1,3,"I log warm-up 3000, 3000 + L-BFGS 500",13,True,True,1.0769586562950355
+repressilator,0.1,3,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",13,True,True,0.9810834116537115
+repressilator,0.1,4,A linear 2000,13,True,True,0.5565225329336807
+repressilator,0.1,4,B log 2000,13,True,True,1.0860156383830017
+repressilator,0.1,4,C log 8000,13,True,True,1.0341989861798608
+repressilator,0.1,4,D log 8000 physics 10,0,False,False,1.5967987307683267
+repressilator,0.1,4,E log 8000 physics 0.1,13,True,True,0.9186461517978899
+repressilator,0.1,4,F log 2000 + L-BFGS 1000,13,True,True,1.0191349023267342
+repressilator,0.1,4,"G linear data 5, 4000 + L-BFGS 2000",13,True,True,0.9896931633414597
+repressilator,0.1,4,"H log data 5, 4000 + L-BFGS 2000",13,True,True,0.9602091360286666
+repressilator,0.1,4,"I log warm-up 3000, 3000 + L-BFGS 500",13,True,True,1.044553481189982
+repressilator,0.1,4,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",13,True,True,0.9389125758520238
+toggle,0.05,0,A linear 2000,4,True,True,0.2574287195536791
+toggle,0.05,0,B log 2000,4,True,True,0.3225953635846855
+toggle,0.05,0,C log 8000,4,True,True,1.3891506151378323
+toggle,0.05,0,D log 8000 physics 10,4,True,True,1.2483562380462412
+toggle,0.05,0,E log 8000 physics 0.1,4,True,True,1.3004964924452835
+toggle,0.05,0,F log 2000 + L-BFGS 1000,4,True,True,1.3952082067869243
+toggle,0.05,0,"G linear data 5, 4000 + L-BFGS 2000",4,True,True,1.392755478851719
+toggle,0.05,0,"H log data 5, 4000 + L-BFGS 2000",4,True,True,1.3987178534907179
+toggle,0.05,0,"I log warm-up 3000, 3000 + L-BFGS 500",4,True,True,1.3948743678684197
+toggle,0.05,0,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",4,True,True,1.4026111781429118
+toggle,0.05,1,A linear 2000,4,True,True,0.24018500159438996
+toggle,0.05,1,B log 2000,4,True,True,0.28322530141915364
+toggle,0.05,1,C log 8000,4,True,True,1.3863905249604336
+toggle,0.05,1,D log 8000 physics 10,4,True,True,1.2579164264087896
+toggle,0.05,1,E log 8000 physics 0.1,4,True,True,1.0904861561883525
+toggle,0.05,1,F log 2000 + L-BFGS 1000,4,True,True,1.3859422738077585
+toggle,0.05,1,"G linear data 5, 4000 + L-BFGS 2000",4,True,True,1.386793545121524
+toggle,0.05,1,"H log data 5, 4000 + L-BFGS 2000",4,True,True,1.392591933277415
+toggle,0.05,1,"I log warm-up 3000, 3000 + L-BFGS 500",4,True,True,1.3851432170947406
+toggle,0.05,1,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",4,True,True,1.396218478837293
+toggle,0.05,2,A linear 2000,4,True,True,0.2947071454918563
+toggle,0.05,2,B log 2000,4,True,True,0.3340844079593397
+toggle,0.05,2,C log 8000,4,True,True,1.4017994790064165
+toggle,0.05,2,D log 8000 physics 10,4,True,True,1.1699767920163857
+toggle,0.05,2,E log 8000 physics 0.1,4,True,True,1.171836324540926
+toggle,0.05,2,F log 2000 + L-BFGS 1000,4,True,True,1.4059064767352967
+toggle,0.05,2,"G linear data 5, 4000 + L-BFGS 2000",4,True,True,1.399037472213148
+toggle,0.05,2,"H log data 5, 4000 + L-BFGS 2000",4,True,True,1.4065320894717357
+toggle,0.05,2,"I log warm-up 3000, 3000 + L-BFGS 500",4,True,True,1.4034758185411182
+toggle,0.05,2,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",4,True,True,1.4091474731988811
+toggle,0.05,3,A linear 2000,4,True,True,0.2857675437371222
+toggle,0.05,3,B log 2000,4,True,True,0.357296749554421
+toggle,0.05,3,C log 8000,4,True,True,1.3855374715925288
+toggle,0.05,3,D log 8000 physics 10,4,True,True,1.2657224526275792
+toggle,0.05,3,E log 8000 physics 0.1,4,True,True,1.3808222249333926
+toggle,0.05,3,F log 2000 + L-BFGS 1000,4,True,True,1.3895046607231325
+toggle,0.05,3,"G linear data 5, 4000 + L-BFGS 2000",4,True,True,1.3933320672452725
+toggle,0.05,3,"H log data 5, 4000 + L-BFGS 2000",4,True,True,1.3986057626933008
+toggle,0.05,3,"I log warm-up 3000, 3000 + L-BFGS 500",4,True,True,1.3865866755377314
+toggle,0.05,3,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",4,True,True,1.403592445577477
+toggle,0.05,4,A linear 2000,4,True,True,0.37340042894759923
+toggle,0.05,4,B log 2000,4,True,True,0.27478534692248785
+toggle,0.05,4,C log 8000,4,True,True,1.404696062800415
+toggle,0.05,4,D log 8000 physics 10,4,True,True,1.0995404682659287
+toggle,0.05,4,E log 8000 physics 0.1,4,True,True,0.7037291864651118
+toggle,0.05,4,F log 2000 + L-BFGS 1000,4,True,True,1.4032980330222677
+toggle,0.05,4,"G linear data 5, 4000 + L-BFGS 2000",4,True,True,1.3990991440048683
+toggle,0.05,4,"H log data 5, 4000 + L-BFGS 2000",4,True,True,1.4055901270138258
+toggle,0.05,4,"I log warm-up 3000, 3000 + L-BFGS 500",4,True,True,1.4052786717823411
+toggle,0.05,4,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",4,True,True,0.7400919232856603
+toggle,0.1,0,A linear 2000,4,True,True,0.3967885313104464
+toggle,0.1,0,B log 2000,4,True,True,0.3525738554958998
+toggle,0.1,0,C log 8000,4,True,True,1.3873813271426128
+toggle,0.1,0,D log 8000 physics 10,4,True,True,1.1261147134506537
+toggle,0.1,0,E log 8000 physics 0.1,4,True,True,1.2783851523020457
+toggle,0.1,0,F log 2000 + L-BFGS 1000,4,True,True,1.3926880057875852
+toggle,0.1,0,"G linear data 5, 4000 + L-BFGS 2000",4,True,True,1.3888164232068678
+toggle,0.1,0,"H log data 5, 4000 + L-BFGS 2000",4,True,True,1.398738958759216
+toggle,0.1,0,"I log warm-up 3000, 3000 + L-BFGS 500",4,True,True,1.388373197267209
+toggle,0.1,0,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",4,True,True,1.4031580739651959
+toggle,0.1,1,A linear 2000,4,True,True,0.21373332637685655
+toggle,0.1,1,B log 2000,4,True,True,0.24160665894790165
+toggle,0.1,1,C log 8000,4,True,True,1.3810697670912229
+toggle,0.1,1,D log 8000 physics 10,4,True,True,1.1531018031101223
+toggle,0.1,1,E log 8000 physics 0.1,4,True,True,0.9661117918314015
+toggle,0.1,1,F log 2000 + L-BFGS 1000,4,True,True,1.3781741362629005
+toggle,0.1,1,"G linear data 5, 4000 + L-BFGS 2000",4,True,True,1.3761844604701703
+toggle,0.1,1,"H log data 5, 4000 + L-BFGS 2000",4,True,True,1.3861291566380511
+toggle,0.1,1,"I log warm-up 3000, 3000 + L-BFGS 500",4,True,True,1.377237030945016
+toggle,0.1,1,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",4,True,True,1.3904805861911487
+toggle,0.1,2,A linear 2000,4,True,True,0.39237614875819243
+toggle,0.1,2,B log 2000,4,True,True,0.3517269672690381
+toggle,0.1,2,C log 8000,4,True,True,1.4099871965096467
+toggle,0.1,2,D log 8000 physics 10,4,True,True,1.0704530579271612
+toggle,0.1,2,E log 8000 physics 0.1,4,True,True,1.0732133752459765
+toggle,0.1,2,F log 2000 + L-BFGS 1000,4,True,True,1.4131286781871264
+toggle,0.1,2,"G linear data 5, 4000 + L-BFGS 2000",4,True,True,1.4016384227966148
+toggle,0.1,2,"H log data 5, 4000 + L-BFGS 2000",4,True,True,1.413845451094794
+toggle,0.1,2,"I log warm-up 3000, 3000 + L-BFGS 500",4,True,True,1.412594219044252
+toggle,0.1,2,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",4,True,True,1.18907300822571
+toggle,0.1,3,A linear 2000,4,True,True,0.28023267432401644
+toggle,0.1,3,B log 2000,4,True,True,0.3312727297017637
+toggle,0.1,3,C log 8000,4,True,True,1.3772244078995184
+toggle,0.1,3,D log 8000 physics 10,4,True,True,1.3254681740386367
+toggle,0.1,3,E log 8000 physics 0.1,4,True,True,1.3769055036927385
+toggle,0.1,3,F log 2000 + L-BFGS 1000,4,True,True,1.379750401445835
+toggle,0.1,3,"G linear data 5, 4000 + L-BFGS 2000",4,True,True,1.3884193686697128
+toggle,0.1,3,"H log data 5, 4000 + L-BFGS 2000",4,True,True,1.3974955952647317
+toggle,0.1,3,"I log warm-up 3000, 3000 + L-BFGS 500",4,True,True,1.3752838918528456
+toggle,0.1,3,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",4,True,True,1.4041351238227857
+toggle,0.1,4,A linear 2000,4,True,True,0.41846429628034626
+toggle,0.1,4,B log 2000,4,True,True,0.3099970603422904
+toggle,0.1,4,C log 8000,4,True,True,1.202370118827381
+toggle,0.1,4,D log 8000 physics 10,4,True,True,0.7177006228496614
+toggle,0.1,4,E log 8000 physics 0.1,4,True,True,0.354152997874358
+toggle,0.1,4,F log 2000 + L-BFGS 1000,4,True,True,1.414209492912817
+toggle,0.1,4,"G linear data 5, 4000 + L-BFGS 2000",4,True,True,0.33887537242699606
+toggle,0.1,4,"H log data 5, 4000 + L-BFGS 2000",4,True,True,0.8446393556625788
+toggle,0.1,4,"I log warm-up 3000, 3000 + L-BFGS 500",4,True,True,1.4147620450044445
+toggle,0.1,4,"J log warm-up 3000, 3000 + L-BFGS 500, physics 0.1",4,True,True,0.3191337668567757
