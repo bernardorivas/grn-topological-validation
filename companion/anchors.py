@@ -7,7 +7,7 @@ import numpy as np
 from scipy.integrate import solve_ivp
 
 from . import emt, synthetic
-from .results import DATA
+from .results import DATA, NETWORK_LABEL
 from topological_validation.distinguishability import region_inequalities
 from topological_validation.parameterization import LUTParameterization
 
@@ -157,7 +157,7 @@ def check():
         else:
             d, counts, outside = synthetic_hits(name)
             assert (d, counts, outside) == (item["d"], sorted(item["hits"]), item["outside"])
-        print(name, "trajectory counts match", flush=True)
+        print(NETWORK_LABEL[name], "trajectory counts match", flush=True)
 
 
 if __name__ == "__main__":

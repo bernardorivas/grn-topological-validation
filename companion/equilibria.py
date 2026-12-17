@@ -101,7 +101,7 @@ def hill(x, t, d):
 
 
 def check_chains(p):
-    """Check the strict switch inequalities of the generating Mixed-2 region."""
+    """Check the strict switch inequalities of the generating region of the activator–repressor circuit."""
     a, b, c, e, A, B, C, E, u, v, w, z = p
     for chain in [
         (a + b, w, a + b + B, u, a + A + b, a + A + b + B),
@@ -111,7 +111,7 @@ def check_chains(p):
 
 
 def mixed_roots(p, refine=False):
-    """Reduce Mixed-2 to a scalar equation in y. Enclose all roots and classify the original Jacobian."""
+    """Reduce the AR circuit to a scalar equation in y. Enclose all roots and classify the original Jacobian."""
     a, b, c, e, A, B, C, E, u, v, w, z = p  # L, G and theta in the order xx, yx, xy, yy.
     k = (u / w) ** 17
     assert k.lo > S
@@ -168,7 +168,7 @@ def mixed_roots(p, refine=False):
                         continue
         mid = (y.lo + y.hi) // 2
         if mid <= y.lo or y.hi - y.lo < 1000:
-            raise ArithmeticError(f"Unresolved Mixed-2 interval [{y.lo},{y.hi}] / {S}")
+            raise ArithmeticError(f"Unresolved AR interval [{y.lo},{y.hi}] / {S}")
         queue.extend((Interval(mid, y.hi), Interval(y.lo, mid)))
     return roots
 
@@ -239,7 +239,7 @@ def mixed():
             box[sinks] += 1
         if sinks != 4:
             print(case, sinks, "sinks")
-    print("Mixed-2", counts)
+    print("AR", counts)
     print("LS box at 20% noise", box)
     assert box == {4: 3, 3: 3, 2: 1}
     assert counts == {("fast-ls", 4): 308, ("fast-ls", 3): 7, ("fast-ls", 2): 1, ("wendy-wnll-d", 4): 828}

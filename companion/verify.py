@@ -115,7 +115,7 @@ def regions():
             match = backend.morse_signature(fit) == backend.morse_signature(region)
             assert match == r.signature_match and (fit == region) == r.region_match, cell
             assert np.isclose(invariant_log_error(backend.model, q, q0), r.invariant_log_error, rtol=1e-10)
-        print(f"{name}: verified regions, graph recovery and log errors", flush=True)
+        print(f"{results.NETWORK_LABEL[name]}: verified regions, graph recovery and log errors", flush=True)
     for r in fits.itertuples():
         assert emt.backend().region_index(emt.truth_point(r.point)) == r.truth_region
         assert coordinates_region(emt.backend(), np.array(json.loads(r.q))) == r.estimate_region

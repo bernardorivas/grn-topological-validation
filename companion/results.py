@@ -7,6 +7,7 @@ import numpy as np
 import pandas as pd
 
 DATA = Path(__file__).resolve().parents[1] / "data"
+NETWORK_LABEL = {"toggle": "Toggle", "repressilator": "Repressilator", "mixed-2": "AR", "mixed-3": "Toggle–repressilator", "emt": "EMT"}
 METHOD = {
     "fast-ls": "LS",
     "fast-ls-wendy-init": "LS from JointWENDy",

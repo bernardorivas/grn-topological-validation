@@ -3,7 +3,7 @@
 The model separates network structure from numerical parameters.  Production
 logic follows DSGRN's product-of-sums convention: each node has one or more
 factors, a factor is a sum of edge signals, and the factors are multiplied.
-This covers the toggle, repressilator, mixed-2, and mixed-3 examples while
+This covers the toggle, repressilator, activator–repressor, and coupled toggle–repressilator examples while
 keeping the inference problem restricted to parameters rather than structure.
 """
 
