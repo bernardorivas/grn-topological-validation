@@ -1,0 +1,47 @@
+\begin{tikzpicture}[
+  text=CMink,font=\small,x=1pt,y=1pt,
+  axis/.style={draw=CMink,line width=.5pt,-{Stealth[length=3.7pt,width=3.6pt]}},
+  wall/.style={draw=CMink!48,line width=.45pt,dash pattern=on 2pt off 1.8pt},
+  xn/.style={draw=CMblue,line width=1pt},
+  yn/.style={draw=CMred,line width=1pt,dash pattern=on 3.4pt off 1.6pt},
+  degree/.style={circle,fill=CMblue!8,draw=CMblue,line width=.65pt,font=\footnotesize,inner sep=0pt,minimum size=13pt},
+  cover/.style={draw=CMink,line width=.65pt,-{Stealth[length=4.4pt,width=4pt]}}
+]
+\foreach \offset/\panel/\hill in {0/a/2,195/b/6}{
+  \begin{scope}[xshift=\offset pt]
+    \node[anchor=west,inner sep=0pt] at (0,125) {\textbf{(\panel)}\enspace $d=\hill$};
+    \begin{scope}[x=18pt,y=18pt]
+      \draw[axis] (0,0) -- (5.8,0) node[right,inner sep=1.5pt] {$x$};
+      \draw[axis] (0,0) -- (0,5.8) node[above,inner sep=1.5pt] {$y$};
+      \foreach \z in {1,3,5}{
+        \draw (0,\z) -- ++(-2pt,0) node[left,inner sep=2pt,font=\footnotesize] {$\z$};
+        \draw (\z,0) -- ++(0,-2pt) node[below,inner sep=2pt,font=\footnotesize] {$\z$};
+      }
+      \draw[wall] (3,0) -- (3,5.6) (0,3) -- (5.6,3);
+      \draw[xn] plot[domain=0:5.6,samples=101] ({1+4/(1+(\x/3)^\hill)},\x);
+      \draw[yn] plot[domain=0:5.6,samples=101] (\x,{1+4/(1+(\x/3)^\hill)});
+      \ifnum\hill=2
+        \filldraw[fill=CMink,draw=white,line width=.5pt] (3,3) circle[radius=2.75pt];
+      \else
+        \filldraw[fill=CMink,draw=white,line width=.5pt] (1.18137232,4.98513939) circle[radius=2.75pt] (4.98513939,1.18137232) circle[radius=2.75pt];
+        \draw[draw=CMink,line width=1.15pt,preaction={draw=white,line width=2.2pt}]
+          (2.855,2.855) -- (3.145,3.145) (2.855,3.145) -- (3.145,2.855);
+      \fi
+    \end{scope}
+    \ifnum\hill=2
+      \node[degree] at (143,50) {$0$};
+    \else
+      \node[degree] (p) at (143,70) {$1$};
+      \node[degree] (left) at (127,30) {$0$};
+      \node[degree] (right) at (159,30) {$0$};
+      \draw[cover] (p) -- (left);
+      \draw[cover] (p) -- (right);
+    \fi
+  \end{scope}
+}
+\draw[xn] (58,125) -- ++(16,0) node[right] {$\dot x=0$};
+\draw[yn] (119,125) -- ++(16,0) node[right] {$\dot y=0$};
+\fill[CMink] (258,125) circle[radius=2.5pt] node[right,inner sep=5pt] {Sink};
+\draw[CMink,line width=1.15pt] (306.4,122.4) -- (311.6,127.6) (306.4,127.6) -- (311.6,122.4);
+\node[right,inner sep=5pt] at (309,125) {Saddle};
+\end{tikzpicture}

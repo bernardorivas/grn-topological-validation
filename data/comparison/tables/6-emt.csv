@@ -1,0 +1,13 @@
+Schedule,Method,Fits,Correct region,Graph,Sink count
+Three hours,LS,24,0,12,24
+Three hours,WENDy,24,0,10,23
+Three hours,PINN,24,0,10,20
+Three hours,Regularized PINN,24,0,9,20
+Dense early,LS,24,5,19,24
+Dense early,WENDy,24,0,7,24
+Dense early,PINN,24,0,12,20
+Dense early,Regularized PINN,24,0,12,20
+Pooled,LS,48,5,31,48
+Pooled,WENDy,48,0,17,47
+Pooled,PINN,48,0,22,40
+Pooled,Regularized PINN,48,0,21,40

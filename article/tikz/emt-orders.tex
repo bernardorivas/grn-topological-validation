@@ -1,0 +1,77 @@
+\begin{tikzpicture}[
+  x=1cm,y=1cm,
+  every node/.style={inner sep=0pt,outer sep=.7pt},
+  morse/.style={circle,draw=CMink,line width=.55pt,minimum size=14pt,fill=white,text=CMink},
+  d0/.style={morse},
+  d1/.style={morse,fill=CMblue!13},
+  d2/.style={morse,fill=CMink,text=white},
+  cover/.style={draw=CMink,line width=.55pt,-{Stealth[length=2.7pt,width=3.6pt]}},
+  branch/.style={draw=CMred}
+]
+  \node[anchor=south] at (-.12,2.06) {\textbf{(a)}\enspace Contrast 2};
+  \node[d2] (g-1008) at (0,0) {$2$};
+  \node[d1,draw=CMred,text=CMred,fill=CMred!8] (g-2) at (-150:2.34) {$1$};
+  \node[d1] (g-21) at (-114:1.62) {$1$};
+  \node[d1] (g-158) at (-42:1.62) {$1$};
+  \node[d1] (g-992) at (30:1.62) {$1$};
+  \node[d1] (g-532) at (102:1.62) {$1$};
+  \node[d1] (g-1005) at (174:1.62) {$1$};
+  \node[d0] (g-0) at (-150:1.62) {$0$};
+  \node[d0,draw=CMred,text=CMred] (g-1) at (-150:3.10) {$0$};
+  \node[d0] (g-20) at (-78:1.62) {$0$};
+  \node[d0] (g-157) at (-6:1.62) {$0$};
+  \node[d0] (g-529) at (66:1.62) {$0$};
+  \node[d0] (g-475) at (138:1.62) {$0$};
+  \draw[cover] (g-1008) -- (g-21);
+  \draw[cover] (g-1008) -- (g-158);
+  \draw[cover] (g-1008) -- (g-992);
+  \draw[cover] (g-1008) -- (g-532);
+  \draw[cover] (g-1008) -- (g-1005);
+  \draw[cover,branch] (g-2) -- (g-0);
+  \draw[cover,branch] (g-2) -- (g-1);
+  \draw[cover] (g-21) -- (g-0);
+  \draw[cover] (g-21) -- (g-20);
+  \draw[cover] (g-158) -- (g-20);
+  \draw[cover] (g-158) -- (g-157);
+  \draw[cover] (g-992) -- (g-157);
+  \draw[cover] (g-992) -- (g-529);
+  \draw[cover] (g-532) -- (g-529);
+  \draw[cover] (g-532) -- (g-475);
+  \draw[cover] (g-1005) -- (g-475);
+  \draw[cover] (g-1005) -- (g-0);
+
+  \begin{scope}[xshift=5.60cm]
+    \node[anchor=south] at (0,2.06) {\textbf{(b)}\enspace Least-squares estimate};
+    \node[d2] (f-851) at (0,0) {$2$};
+    \node[d1] (f-7) at (-120:1.62) {$1$};
+    \node[d1] (f-78) at (-60:1.62) {$1$};
+    \node[d1] (f-705) at (0:1.62) {$1$};
+    \node[d1] (f-471) at (60:1.62) {$1$};
+    \node[d1] (f-477) at (120:1.62) {$1$};
+    \node[d1] (f-405) at (180:1.62) {$1$};
+    \node[d0] (f-0) at (-150:1.62) {$0$};
+    \node[d0] (f-6) at (-90:1.62) {$0$};
+    \node[d0] (f-54) at (-30:1.62) {$0$};
+    \node[d0] (f-467) at (30:1.62) {$0$};
+    \node[d0] (f-470) at (90:1.62) {$0$};
+    \node[d0] (f-398) at (150:1.62) {$0$};
+    \draw[cover] (f-851) -- (f-7);
+    \draw[cover] (f-851) -- (f-78);
+    \draw[cover] (f-851) -- (f-705);
+    \draw[cover] (f-851) -- (f-471);
+    \draw[cover] (f-851) -- (f-477);
+    \draw[cover] (f-851) -- (f-405);
+    \draw[cover] (f-7) -- (f-0);
+    \draw[cover] (f-7) -- (f-6);
+    \draw[cover] (f-78) -- (f-6);
+    \draw[cover] (f-78) -- (f-54);
+    \draw[cover] (f-705) -- (f-54);
+    \draw[cover] (f-705) -- (f-467);
+    \draw[cover] (f-471) -- (f-467);
+    \draw[cover] (f-471) -- (f-470);
+    \draw[cover] (f-477) -- (f-470);
+    \draw[cover] (f-477) -- (f-398);
+    \draw[cover] (f-405) -- (f-398);
+    \draw[cover] (f-405) -- (f-0);
+  \end{scope}
+\end{tikzpicture}

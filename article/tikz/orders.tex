@@ -1,0 +1,40 @@
+\begin{tikzpicture}[
+  font=\small, text=CMink, x=1pt, y=1pt,
+  vertex/.style={circle,draw=CMink,line width=.62pt,fill=white,
+                 font=\footnotesize, inner sep=0pt, minimum size=14pt},
+  middle/.style={vertex,fill=CMblue!10,draw=CMblue},
+  apex/.style={vertex,fill=CMink,text=white},
+  zero/.style={vertex,draw=CMred,line width=1pt},
+  cover/.style={line width=.63pt,draw=CMink!80,-{Stealth[length=4.5pt,width=4.1pt]}},
+  throughzero/.style={cover,draw=CMred,line width=1pt}
+]
+\foreach \panel/\shift/\region in {a/0/712,b/200/1492}{
+  \begin{scope}[xshift=\shift pt]
+    \node at (0,67) {\textbf{(\panel)}\enspace Region \region};
+    % The common positions pair vertices of the induced nonzero-rank orders.
+    \node[apex] (A) at (0,0) {$2$};
+    \node[middle] (N) at (0,43) {$1$};
+    \node[middle] (E) at (63,0) {$1$};
+    \node[middle] (S) at (0,-43) {$1$};
+    \node[middle] (W) at (-63,0) {$1$};
+    \node[vertex] (NE) at (63,43) {$0$};
+    \node[vertex] (SE) at (63,-43) {$0$};
+    \node[vertex] (SW) at (-63,-43) {$0$};
+    \node[vertex] (NW) at (-63,43) {$0$};
+    \foreach \source/\target in {
+      A/N,A/E,A/S,A/W,N/NE,E/NE,E/SE,S/SE,S/SW,W/SW%
+    }{
+      \draw[cover] (\source) -- (\target);
+    }
+    \ifnum\region=712\relax
+      \node[zero] (Z) at (-36,24) {};
+      \draw[throughzero] (N) -- (Z);
+      \draw[throughzero] (W) -- (Z);
+      \draw[throughzero] (Z) -- (NW);
+    \else
+      \draw[throughzero] (N) -- (NW);
+      \draw[throughzero] (W) -- (NW);
+    \fi
+  \end{scope}
+}
+\end{tikzpicture}

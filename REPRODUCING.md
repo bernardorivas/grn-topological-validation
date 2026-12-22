@@ -2,7 +2,40 @@
 
 Run commands from the repository root. The [notebooks](README.md) are independent. Each reads the saved data, so changing a fit in `runs/` does not change a reference table. The checks use Python assertions. Keep them enabled.
 
+## Current article
+
+Use the [Python 3.12 setup](README.md#reproduce-the-article). The [main notebook](20_v3.ipynb) and the commands below read the same 1,008 records. There are 672 primary estimates and 336 additional choices of PINN start. The [data dictionary](data/comparison/README.md) defines the fields.
+
+```sh
+python -m article --quick
+python -m article
+```
+
+The first command validates the frozen design, the six records per data set, shared input hashes, selection statuses, cohort sizes and recovery totals. It calculates the six tables and compares every displayed value with the [article tables](data/comparison/tables/) at the precision used in the manuscript. The second command includes these checks and repeats the numerical work below. Logs are in `runs/article/logs/`, tables in `runs/article/tables/` and numerical PDFs in `runs/article/figures/`.
+
+| Article | Computation from the saved estimates |
+| --- | --- |
+| Tables 1 and 5 | [Network definitions](topological_validation/examples.py), scaled thresholds and strict region radii. |
+| Tables 2 and 6 | [The four-method comparison](article/tables.py) on 120 small-circuit and 48 EMT data sets. Each success count uses the entire corresponding row of fits. |
+| Tables 3 and 4 | Three [earlier fits and 400 paired AR data sets](v3/tables.py). Both members of each pair share the same observation hash. |
+| Sections 5 and 6 | [Region and graph checks](article/graphs.py) for all 1,008 records. Check all 87 EMT inequalities with interval arithmetic. Test directed graph isomorphism preserving every rank tuple, including zeros. |
+| Hill equilibria | [Recount equilibria and sinks](article/comparison.py) for the 672 primary estimates. Check the two toggle boxes, the repressilator slope product and all 192 EMT phenotype triples. Repeat the classification with the generating Snail1 cutoff for the 48 LS estimates. |
+| Appendix C | [Independently integrate](article/trajectories.py) every fitted system in concentrations at tighter tolerances. Verify the change in trajectory error is below 1e-9 for each of the 1,008 records. Compare both choices of PINN start. |
+| Figures 1–10 and Table 5 | [Plot sources, graph checks and the TikZ build](article/FIGURES.md). The standalone driver compiles six diagrams, including the signed EMT network. |
+
+Run `python -m companion.verify --notebooks` to execute all 20 notebooks in separate kernels without changing their saved outputs. Select the same Python environment for Jupyter and the command line. A CPU is sufficient.
+
+### Rebuilding or refitting
+
+Install the [optional solvers](#install-the-optional-solvers) to recompute the graph archive or to generate new fits. Only refitting uses Julia and PyTorch.
+
+- `python -m article.graphs --rebuild` reconstructs the 89 distinct labeled graphs from the pinned DSGRN fork, checks each region index and compares the new graphs to the saved graphs up to isomorphism.
+- `python -m article --rebuild` runs the standard article checks and also recomputes the region, graph, root and sink counts and both errors directly from the fitted kinetic vectors. This option can take several minutes.
+- The [matched runner](fair/README.md) prepares identical data and eight proposals for the four methods, fits all four and scores the resulting estimates. Refitting uses its own output directory. It does not overwrite the data used by the notebooks.
+
 ## Reproduce the v3 results
+
+**Earlier experiment.** Table and figure numbers from here through the end of this section belong to the earlier study. For the current manuscript use `python -m article`. In particular, the historical EMT cohort has no integral PINN fits.
 
 Install [requirements.txt](requirements.txt) with Python 3.12 as described in the [README](README.md). The following commands use the archived estimates. They require no Julia installation, GPU, or DSGRN build.
 
@@ -71,7 +104,7 @@ The toggle refit was tested with Python 3.12, NumPy 2.5.5, SciPy 1.18.1 and PyTo
 
 ## Fit one dataset
 
-Set `REFIT = True` in the last cell of a method notebook. The cell regenerates the bundle, fits the model and scores the estimate. To work with another dataset, select a row from the archive. For example, the AR fit with two Hill sinks is
+For the four-method comparison, use [the matched runner](fair/README.md) or the last cell of [notebook 20](20_v3.ipynb). For the earlier single-method toggle example, set `REFIT = True` in the last cell of notebook 01, 02 or 03. The cell regenerates the bundle, fits the model and scores the estimate. To work with another dataset, select a row from the archive. For example, the AR fit with two Hill sinks is
 
 ```python
 from companion import results, refit
@@ -88,7 +121,7 @@ The first run can spend considerable time compiling Julia code. A subsequent inv
 
 ## Repeat a study
 
-The [refit driver](companion/refit.py) uses the saved row keys as its run plan. It regenerates trajectories and optimizer starts, including prerequisite box fits for the two-stage design. The following example selects the toggle core runs for one seed across noise levels and designs.
+This section concerns earlier studies. Use [the matched runner](fair/README.md) for Tables 2 and 6 of the current article. The [earlier refit driver](companion/refit.py) uses the saved row keys as its run plan. It regenerates trajectories and optimizer starts, including prerequisite box fits for the two-stage design. The following example selects the toggle core runs for one seed across noise levels and designs.
 
 ```sh
 python -m companion.refit core --network toggle --seed 7

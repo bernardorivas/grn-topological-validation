@@ -2,6 +2,10 @@
 
 All observations were simulated. [Network definitions](../topological_validation/examples.py) fix edge order, signed interactions, logic, degradation rates and Hill exponents. For a model with $E$ edges the saved `q` is a JSON array of length $3E$ in the order $(\log L,\log(U-L),\log T)$, with $T_e=\gamma_{s(e)}\theta_e$. The public files contain kinetic estimates and scores. The refit code regenerates trajectory arrays, initial guesses and covariance estimates.
 
+## Four-method comparison in the current article
+
+[Comparison data and definitions](comparison/README.md) cover all 168 data sets shared by LS, WENDy, the integral PINN and the regularized integral PINN. The [compressed parameter and score table](comparison/comparison.csv.gz) supplies Tables 2 and 6 and Figures 3 and 9. The remainder of this file describes the earlier experiments, including those retained in Tables 3 and 4.
+
 ## Matched fits in v3
 
 [The selection code](../v3/matched.py) reads [synthetic.csv.gz](synthetic.csv.gz) directly. It selects `section=core` and `design=box`. The main comparison uses seeds 0 through 19 at log noise 0.01, 0.05, 0.1 and 0.2 for each of three circuits and three methods. This gives 720 fits on 240 data sets. The extended AR comparison uses seeds 0 through 99 for LS and JointWENDy. Its 400 pairs include the original 80 AR data sets and add 640 fits. Together the comparisons use 1,360 fits on 560 distinct data sets.

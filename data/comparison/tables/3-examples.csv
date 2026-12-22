@@ -1,0 +1,4 @@
+Circuit,Method,Seed,E,Radius,D_traj,Region,Graph,True sinks,Fitted sinks
+Toggle,LS,18,1.15134,0.25541,0.04210,Yes,Yes,2,2
+AR,LS,0,0.08932,0.09116,0.01724,Yes,Yes,4,3
+AR,WENDy,0,0.84608,0.09116,0.05602,No,No,4,4

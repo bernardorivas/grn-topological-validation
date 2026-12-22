@@ -118,7 +118,7 @@ class NodeProfile:
                 fitted = fitted * factor_value(index)
             residual = project(fitted) - self.target
             cost = float(residual @ residual)
-            if previous - cost <= tolerance * max(previous, 1e-300):
+            if np.isfinite(previous) and previous - cost <= tolerance * max(previous, 1e-300):
                 break
             previous = cost
         maxima = np.array([value.sum() for value in values])
@@ -163,9 +163,15 @@ def profile_starts(
     grid_budget: int = 20_000,
     candidates_per_node: int = 3,
     max_starts: int = 8,
+    structured_sweeps: int = 1,
     radii: tuple[int, ...] | None = None,
 ) -> NDArray[np.float64]:
-    """Starts in ``(log L, log(U-L), log T)`` from per-node threshold profiles."""
+    """Starts in ``(log L, log(U-L), log T)`` from per-node threshold profiles.
+
+    Earlier studies stopped after one sweep because the first cost was compared with infinity. Preserve that result for historical refits. The matched comparison explicitly allows up to 60 sweeps with a finite previous cost.
+    """
+    if structured_sweeps < 1:
+        raise ValueError("At least one structured sweep is required")
 
     observed = np.asarray(observed, dtype=np.float64)
     dt = float(times[1] - times[0])
@@ -213,7 +219,7 @@ def profile_starts(
             )
             thresholds = np.exp(result.x)
             relaxed_cost, _ = profile.solve(thresholds)
-            _, structured = profile.structured_fit(thresholds)
+            _, structured = profile.structured_fit(thresholds, sweeps=structured_sweeps)
             refined.append((relaxed_cost, structured))
         refined.sort(key=lambda item: item[0])
         per_node.append(refined)

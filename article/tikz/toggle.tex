@@ -1,0 +1,46 @@
+\begin{tikzpicture}[
+  font=\small, text=CMink,
+  axis/.style={draw=CMink, line width=.55pt, -{Stealth[length=4pt,width=4pt]}},
+  threshold/.style={draw=CMink!64, line width=.55pt, dash pattern=on 3pt off 2.4pt},
+  trace/.style={line width=1.05pt, line cap=round, line join=round},
+  flowarrow/.style={-{Stealth[length=4.6pt,width=4pt]}},
+  title/.style={font=\small, anchor=west, inner sep=0pt},
+  endpoint/.style={font=\footnotesize, inner sep=1.8pt}
+]
+\foreach \panel/\shift/\cut/\heading in {
+  a/0/4/{Two attracting equilibria},
+  b/200/6/{One attracting equilibrium}
+}{
+  \begin{scope}[xshift=\shift pt,x=24pt,y=21pt]
+    \node[title] at (0,7.10) {\textbf{(\panel)}\enspace \heading};
+    \draw[threshold] (3,0) -- (3,6.55);
+    \draw[threshold] (0,\cut) -- (6.35,\cut);
+    \draw[axis] (0,0) -- (6.6,0) node[right,inner sep=2pt] {$x$};
+    \draw[axis] (0,0) -- (0,6.78) node[left,inner sep=2pt] {$y$};
+    \foreach \i in {1,3,5}
+      \draw[CMink,line width=.5pt] (\i,0) -- ++(0,-2pt) node[below,inner sep=2pt,font=\footnotesize] {$\i$};
+    \foreach \j in {1,5,\cut}
+      \draw[CMink,line width=.5pt] (0,\j) -- ++(-2pt,0) node[left,inner sep=2pt,font=\footnotesize] {$\j$};
+    \node[endpoint,above left] at (6.33,\cut) {$\theta=\cut$};
+
+    % The orbit from (5.5,0.5) stays below both values of theta.
+    \draw[trace,CMblue] (5.5,.5) -- (5,1);
+    \filldraw[draw=CMblue,fill=white,line width=.75pt] (5.5,.5) circle[radius=2.05pt];
+    \fill[CMblue] (5,1) circle[radius=2.3pt];
+    \node[endpoint,above right,CMblue] at (5,1) {$(5,1)$};
+
+    % At theta=6 the second orbit reaches (3,5) before changing direction.
+    \ifnum\cut=4\relax
+      \draw[trace,CMred] (.5,5) -- (1,5);
+      \fill[CMred] (1,5) circle[radius=2.3pt];
+      \node[endpoint,above right,CMred] at (1,5) {$(1,5)$};
+    \else
+      \draw[trace,CMred] (.5,5) -- (3,5) -- (5,1);
+      \draw[trace,CMred,flowarrow] (1.1,5) -- (1.93,5);
+      \draw[trace,CMred,flowarrow] (3.63,3.74) -- (4.07,2.86);
+      \fill[CMblue] (5,1) circle[radius=2.3pt];
+    \fi
+    \filldraw[draw=CMred,fill=white,line width=.75pt] (.5,5) circle[radius=2.05pt];
+  \end{scope}
+}
+\end{tikzpicture}

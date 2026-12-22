@@ -1,0 +1,63 @@
+\begin{tikzpicture}[
+  font=\small, text=CMink, x=1pt, y=1pt,
+  title/.style={font=\small, anchor=west, inner sep=0pt},
+  wall/.style={draw=CMink!62, line width=.5pt, dash pattern=on 2.5pt off 2pt},
+  axis/.style={draw=CMink, line width=.55pt,-{Stealth[length=4pt,width=4pt]}},
+  face/.style={draw=CMink, line width=.66pt,-{Stealth[length=4.4pt,width=4pt]}},
+  degree/.style={circle,fill=CMblue!8,draw=CMblue,line width=.65pt,
+                font=\footnotesize,inner sep=0pt,minimum size=14pt},
+  cover/.style={draw=CMink,line width=.65pt,-{Stealth[length=4.4pt,width=4pt]}},
+  param/.style={circle,draw=CMink!65,fill=white,line width=.6pt,inner sep=0pt,minimum size=4.5pt}
+]
+\node[title] at (0,112) {\textbf{(a)}\enspace Switching cells};
+\begin{scope}[x=15pt,y=14pt]
+  \fill[CMblue!8] (0,4) rectangle (3,6.5);
+  \fill[CMblue!8] (3,0) rectangle (6.35,4);
+  \draw[wall] (3,0) -- (3,6.5);
+  \draw[wall] (0,4) -- (6.35,4);
+  \draw[axis] (0,0) -- (6.58,0) node[right,inner sep=2pt] {$x$};
+  \draw[axis] (0,0) -- (0,6.72) node[above,inner sep=2pt] {$y$};
+  \draw[CMink,line width=.55pt] (3,0) -- ++(0,-2pt) node[below,inner sep=2pt] {$3$};
+  \draw[CMink,line width=.55pt] (0,4) -- ++(-2pt,0) node[left,inner sep=2pt] {$4$};
+  \draw[face] (2.45,2) -- (3.55,2);
+  \draw[face] (3.55,5.35) -- (2.45,5.35);
+  \draw[face] (1.47,3.43) -- (1.47,4.57);
+  \draw[face] (4.95,4.57) -- (4.95,3.43);
+  \fill[CMblue] (1,5) circle[radius=2.15pt];
+  \fill[CMblue] (5,1) circle[radius=2.15pt];
+  \node[font=\footnotesize,CMblue,above,inner sep=2.8pt] at (1,5) {$(1,5)$};
+  \node[font=\footnotesize,CMblue,left,inner sep=1.8pt] at (5,1) {$(5,1)$};
+\end{scope}
+
+\begin{scope}[xshift=142pt]
+  \node[title] at (0,112) {\textbf{(b)}\enspace Parameter graph};
+  \node[font=\footnotesize,left,inner sep=0pt] at (23,91) {$T_{yx}$};
+  \foreach \xpos in {30,64,98}
+    \draw[CMink!56,line width=.65pt] (\xpos,13) -- (\xpos,81);
+  \foreach \ypos in {13,47,81}
+    \draw[CMink!56,line width=.65pt] (30,\ypos) -- (98,\ypos);
+  \foreach \i in {0,1,2} {
+    \foreach \j in {0,1,2} {
+      \node[param] at ({30+34*\i},{13+34*\j}) {};
+    }
+  }
+  \node[param,draw=CMblue,fill=CMblue,minimum size=7pt] at (64,47) {};
+  \foreach \i/\ineq in {0/{<1},1/{(1,5)},2/{>5}} {
+    \node[font=\footnotesize,anchor=east,inner sep=0pt] at (23,{13+34*\i}) {$\ineq$};
+    \node[font=\footnotesize,anchor=north,inner sep=0pt] at ({30+34*\i},6) {$\ineq$};
+  }
+  \node[font=\footnotesize,anchor=north,inner sep=0pt] at (64,-10) {$T_{xy}$};
+\end{scope}
+
+\begin{scope}[xshift=284pt]
+  \node[title] at (0,112) {\textbf{(c)}\enspace Conley--Morse graphs};
+  \node[degree] (upper) at (32,76) {$1$};
+  \node[degree] (left) at (10,28) {$0$};
+  \node[degree] (right) at (54,28) {$0$};
+  \node[degree,draw=CMink,fill=white] at (111,28) {$0$};
+  \draw[cover] (upper) -- (left);
+  \draw[cover] (upper) -- (right);
+  \node[font=\footnotesize,CMblue] at (32,3) {Center};
+  \node[font=\footnotesize] at (111,3) {Other regions};
+\end{scope}
+\end{tikzpicture}

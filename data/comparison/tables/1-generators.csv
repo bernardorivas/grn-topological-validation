@@ -1,0 +1,7 @@
+Circuit,Interaction,L,U,T,d,Radius
+Toggle,"y⊣x, x⊣y",1,5,3,6,0.25541
+Repressilator,"z⊣x, x⊣y, y⊣z",0.32,3.20,1,5,0.56972
+AR,x→x,1,4,4,17,0.09116
+AR,y→x,1,2,1.5,17,0.09116
+AR,x⊣y,1,2,2.5,17,0.09116
+AR,y→y,1,4,3,17,0.09116

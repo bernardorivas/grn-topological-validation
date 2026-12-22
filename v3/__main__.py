@@ -16,6 +16,7 @@ def main():
     args = parser.parse_args()
     if not __debug__:
         parser.error("Run without -O to enable the verification checks.")
+    print("Earlier experiment (v3). Run python -m article for the current four-method tables.", flush=True)
     from .report import write_tables
 
     write_tables()

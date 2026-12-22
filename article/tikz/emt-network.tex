@@ -1,0 +1,33 @@
+\begin{tikzpicture}[
+  x=1pt,y=1pt,font=\footnotesize,text=CMink,
+  gene/.style={draw=CMink!78,fill=white,line width=.52pt,
+               inner sep=2.5pt,minimum height=15pt,minimum width=36pt},
+  repression/.style={draw=CMink!78,line width=.63pt,shorten >=2.7pt,-{Bar[width=5.1pt]}},
+  activation/.style={draw=CMink!78,line width=.63pt,shorten >=1.5pt,-{Stealth[length=4.4pt,width=4.1pt]}},
+  contrast label/.style={inner sep=1.6pt,fill=white,font=\scriptsize}
+]
+\node[gene] (T) at (32,129) {TGF$\beta$};
+\node[gene] (M) at (91,86) {miR200};
+\node[gene] (S) at (32,38) {Snail1};
+\node[gene] (O) at (151,129) {Ovol2};
+\node[gene] (Z) at (151,38) {Zeb1};
+\node[gene] (R) at (91,0) {miR34a};
+% The edges appear in the table order, with endpoints separated for reciprocal edges.
+\draw[repression] (M.north west) -- ([xshift=10pt]T.south);       % 0
+\draw[repression] (O.west) -- (T.east);                         % 1
+\draw[repression] (S.north east) -- (M.south west);              % 2
+\draw[repression,draw=CMred,line width=.94pt]
+  ([yshift=4pt]Z.west) to[bend left=6]
+    node[contrast label,below,sloped,text=CMred] {C2} ([xshift=3pt]M.south); % 3
+\draw[repression] ([yshift=4pt]S.west) to[out=158,in=202,looseness=6]
+  ([yshift=-4pt]S.west);                                       % 4
+\draw[repression] (R.north west) -- ([xshift=4pt]S.south);       % 5
+\draw[activation] (T.south) -- (S.north);                       % 6
+\draw[repression] ([xshift=-5pt]Z.north) -- ([xshift=-5pt]O.south); % 7
+\draw[repression] (M.south east) -- ([xshift=-13pt]Z.north);     % 8
+\draw[repression] ([xshift=5pt]O.south) -- ([xshift=5pt]Z.north); % 9
+\draw[activation,draw=CMblue,line width=.94pt]
+  (S.east) -- node[contrast label,above,text=CMblue] {C1} (Z.west);         % 10
+\draw[repression] ([xshift=11pt]S.south) -- ([xshift=-2pt]R.north); % 11
+\draw[repression] (Z.south west) -- (R.north east);              % 12
+\end{tikzpicture}

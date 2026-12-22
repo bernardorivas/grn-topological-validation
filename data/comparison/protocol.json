@@ -1,0 +1,1240 @@
+{
+ "cases": [
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000000,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000100,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000200,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000300,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001000,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001100,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001200,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001300,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002000,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002100,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002200,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002300,
+   "sigma": 0.2
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "grounded",
+   "seed": 87000000,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "grounded",
+   "seed": 87000100,
+   "sigma": 0.1
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "contrast-1",
+   "seed": 87001000,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "contrast-1",
+   "seed": 87001100,
+   "sigma": 0.1
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "contrast-2",
+   "seed": 87002000,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "contrast-2",
+   "seed": 87002100,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000001,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000101,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000201,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000301,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001001,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001101,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001201,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001301,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002001,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002101,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002201,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002301,
+   "sigma": 0.2
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "grounded",
+   "seed": 87000001,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "grounded",
+   "seed": 87000101,
+   "sigma": 0.1
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "contrast-1",
+   "seed": 87001001,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "contrast-1",
+   "seed": 87001101,
+   "sigma": 0.1
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "contrast-2",
+   "seed": 87002001,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "contrast-2",
+   "seed": 87002101,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000002,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000102,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000202,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000302,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001002,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001102,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001202,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001302,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002002,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002102,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002202,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002302,
+   "sigma": 0.2
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "grounded",
+   "seed": 87000002,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "grounded",
+   "seed": 87000102,
+   "sigma": 0.1
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "contrast-1",
+   "seed": 87001002,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "contrast-1",
+   "seed": 87001102,
+   "sigma": 0.1
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "contrast-2",
+   "seed": 87002002,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "contrast-2",
+   "seed": 87002102,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000003,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000103,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000203,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000303,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001003,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001103,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001203,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001303,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002003,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002103,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002203,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002303,
+   "sigma": 0.2
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "grounded",
+   "seed": 87000003,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "grounded",
+   "seed": 87000103,
+   "sigma": 0.1
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "contrast-1",
+   "seed": 87001003,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "contrast-1",
+   "seed": 87001103,
+   "sigma": 0.1
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "contrast-2",
+   "seed": 87002003,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "contrast-2",
+   "seed": 87002103,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000004,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000104,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000204,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000304,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001004,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001104,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001204,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001304,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002004,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002104,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002204,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002304,
+   "sigma": 0.2
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "grounded",
+   "seed": 87000004,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "grounded",
+   "seed": 87000104,
+   "sigma": 0.1
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "contrast-1",
+   "seed": 87001004,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "contrast-1",
+   "seed": 87001104,
+   "sigma": 0.1
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "contrast-2",
+   "seed": 87002004,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "contrast-2",
+   "seed": 87002104,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000005,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000105,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000205,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000305,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001005,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001105,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001205,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001305,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002005,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002105,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002205,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002305,
+   "sigma": 0.2
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "grounded",
+   "seed": 87000005,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "grounded",
+   "seed": 87000105,
+   "sigma": 0.1
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "contrast-1",
+   "seed": 87001005,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "contrast-1",
+   "seed": 87001105,
+   "sigma": 0.1
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "contrast-2",
+   "seed": 87002005,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "contrast-2",
+   "seed": 87002105,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000006,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000106,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000206,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000306,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001006,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001106,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001206,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001306,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002006,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002106,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002206,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002306,
+   "sigma": 0.2
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "grounded",
+   "seed": 87000006,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "grounded",
+   "seed": 87000106,
+   "sigma": 0.1
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "contrast-1",
+   "seed": 87001006,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "contrast-1",
+   "seed": 87001106,
+   "sigma": 0.1
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "contrast-2",
+   "seed": 87002006,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "contrast-2",
+   "seed": 87002106,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000007,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000107,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000207,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000307,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001007,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001107,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001207,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001307,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002007,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002107,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002207,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002307,
+   "sigma": 0.2
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "grounded",
+   "seed": 87000007,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "grounded",
+   "seed": 87000107,
+   "sigma": 0.1
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "contrast-1",
+   "seed": 87001007,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "contrast-1",
+   "seed": 87001107,
+   "sigma": 0.1
+  },
+  {
+   "grid": "3h",
+   "key": "emt",
+   "point": "contrast-2",
+   "seed": 87002007,
+   "sigma": 0.1
+  },
+  {
+   "grid": "dense-early",
+   "key": "emt",
+   "point": "contrast-2",
+   "seed": 87002107,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000008,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000108,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000208,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000308,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001008,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001108,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001208,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001308,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002008,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002108,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002208,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002308,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000009,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000109,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000209,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "mixed-2",
+   "point": "reference",
+   "seed": 86000309,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001009,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001109,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001209,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "toggle",
+   "point": "reference",
+   "seed": 86001309,
+   "sigma": 0.2
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002009,
+   "sigma": 0.01
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002109,
+   "sigma": 0.05
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002209,
+   "sigma": 0.1
+  },
+  {
+   "grid": "box",
+   "key": "repressilator",
+   "point": "reference",
+   "seed": 86002309,
+   "sigma": 0.2
+  }
+ ],
+ "development": false,
+ "dsgrn": "0dd438c5aa97c2a5dd7767bac271c5c086a54c0f",
+ "files": {
+  "code/experiments/fair/colab_run.py": "4565c56273196f56b1e0283a054e8c565e70900acf9dff8242678ca27a81ca6d",
+  "code/experiments/fair/design.py": "edc4b3cb9bd37589eed1c3b952dc62fd8866ef264ec6c737228a6c10cb94d74c",
+  "code/experiments/fair/fit.jl": "f1c4bdbd5b0da59765528de17028130885c7ff8643c0d02852bef7bde5a9049e",
+  "code/experiments/fair/gpu_test.py": "4f42a76ada3b4d3b2e4f45beb5a9a3af94b71f4b6c2945ddd9618276ec61c6ef",
+  "code/experiments/fair/pinn.py": "ea781ba7fb06da9024c9127e385526bb416f23359a4627de5f937bad090a0a7d",
+  "code/experiments/fair/run.py": "73c1dad88c4fcac0edd04dce9346db8e76900a83fdbcf5744f93b59b78e3a630",
+  "code/experiments/fair/score.py": "dd3a999c78ee3c2551bab61534b4a38323678fb200146712c2b3ff67a4a52567",
+  "code/julia/Manifest.toml": "e7a582665e643a73bca7471bc23fdf13364d0ef05e78754db295d18b621726e0",
+  "code/julia/Project.toml": "860711101f14c380deee79afa6ca3ce46043c2541a301673ee2b506271832bf5",
+  "code/julia/src/FastLS.jl": "9c750d5a02824566b34c5285f1d1b06729fe456d8a602bcd334c6c629e86a807",
+  "code/julia/src/RegulatoryWENDyBridge.jl": "c50b1062abef9cd55446f54307753ff1cbbb75f0a1515bc735c6a9f3055f2630",
+  "code/julia/src/WENDy.jl": "430cb1e53c7b0cce3b251f9efb3bc903ef453a94ace36ed1180eadd9d104fd80",
+  "code/julia/src/walls.jl": "0e4fd5c25a15f9484e1745d28399d3a9ced43a7158f89424433d2d7398c0e6c8",
+  "code/julia/src/weakform/covariance.jl": "ac5550553386c9bc9312aa582d3121f83c47bfdbf5600e7b2ade584ba03392d2",
+  "code/julia/src/weakform/gaussian.jl": "1fc93c9475fcadeb5e4627e9f1b1091e522ef6ee7404d4d4bb91afc1d70d12ad",
+  "code/julia/src/weakform/noise.jl": "a8c5c2ecd35bfa6e932c740e40cc31acf5ffb2dd3ce7896737ab3320299172e2",
+  "code/julia/src/weakform/problem.jl": "58b04e118d68fe9074f154a91ccc101280d97bf2239bf4510afb997cec2ddd3d",
+  "code/julia/src/weakform/quotient.jl": "395696215b933b34044a5f64ba08d28a74bfcc734276f633a103a8eec77e1152",
+  "code/julia/src/weakform/regulatory_model.jl": "f6d735082ac15fb9c2adc9f94f2b586535121ce70f2e12782c1043600059f98b",
+  "code/julia/src/weakform/solvers.jl": "1340d3552c06e03623073c5eb7c31cb2644f5e305fde0c0a3dc5ae5f1adc2d5d",
+  "code/julia/src/weakform/test_functions.jl": "c676c4518888e70e5597fecd1cc0d722bb4559b5f620ebb604f7b7cc205a5174",
+  "code/requirements.txt": "6dddf3efd81c3bd9c55d41adadb8bdc3bc78894d342c871721ac52ce5667e165",
+  "code/src/topological_validation/__init__.py": "95608988d21797318d16c2a332d5fd0c404c294eec11fc78a883113107ca9a71",
+  "code/src/topological_validation/contracts.py": "de762726fa123d3567c156e16c49911ea1fc736212028a7fd8066f53ad08aa0c",
+  "code/src/topological_validation/datasets.py": "08f9605f3b866c55b63e92d038dd0044ec7d683f451896c46dd7ea2b42408b8e",
+  "code/src/topological_validation/designs.py": "8bcf395d6ce7416f35c4e8eb7798f1887dbaa322c6d10f6e64c5a92fc88fb965",
+  "code/src/topological_validation/distinguishability.py": "f02ba02eaec505bb5bfa1b51c6aabb573d2390f872b17bda706423dd18379047",
+  "code/src/topological_validation/dsgrn_backend.py": "68f26bf26bfd92dc9911aa5a571a71a00b30ff1ed73e134aded30f69b455a66a",
+  "code/src/topological_validation/emt_phenotypes.py": "7ba7375746ee7995ca48759bc85247f67573b42ac4c3113dca2d22bba99dc243",
+  "code/src/topological_validation/example_catalog.py": "f17f0996956cadcbfaedd8ad6f81d2afce1e98cc735f620ecef032415a30e044",
+  "code/src/topological_validation/examples.py": "d57936fddae4f7d31041fb2071ae69dc5547f992c583e8888b1bfce0ea815933",
+  "code/src/topological_validation/fast_ls.py": "b7a4cf85fef07b1ed0436f36a6d340081752b521209d15a2794623268316e4f8",
+  "code/src/topological_validation/identifiability.py": "4b88d46ba5204b1000c06e6d8450552826ec8619c8c4bfc368f0a2e82f054933",
+  "code/src/topological_validation/inference/__init__.py": "bd8f31c338db4fad1a81a58c89a7945696c7cb2796736114b5d552257ee69140",
+  "code/src/topological_validation/inference/integral.py": "56941395c035ee6930556dba0c52a99e65e4340f8d013451d2216acd648b2342",
+  "code/src/topological_validation/inference/least_squares.py": "e8b12effe884a488aa3be4c3fd084812858f97ba902534f1fcd4a4ab7c487f44",
+  "code/src/topological_validation/inference/pinn.py": "682401ab3c595fd17f75be8dc8a646a982de3ce6de2f67c16bd523ec5ec7ad5a",
+  "code/src/topological_validation/joint_study.py": "16bd0934ef029d94a5cdbaa32e4eafe039136fc8a219ace72a0234cef54dcffc",
+  "code/src/topological_validation/margins.py": "4ce88ffa33da35d1a0f76e66d3b3b9dff722c40af7d2b0fb5e62a586476b83d4",
+  "code/src/topological_validation/model.py": "f1de9a822c669f6e1f23489980f8a93a60c968aaaecfa399df5c8bdc9776c001",
+  "code/src/topological_validation/noise.py": "62b46d10daf84fd94f5c4f757fda4643d4f2910d836ad473ba054b6fac4315b9",
+  "code/src/topological_validation/parameterization.py": "59588b727a6c9c1790b13e1cdbcb65c2e1716b7b26ee6b3757c827f03a9b087b",
+  "code/src/topological_validation/sampling.py": "9d013d4735fd89694bf9b0f8a65df9339ca17bb2d976479631ce6766d0ac4b90",
+  "code/src/topological_validation/simulation.py": "8936fa9d61965d691c4dcec46ee31af13df6da63bee149ed317d4a349af641d4",
+  "code/src/topological_validation/threshold_profile.py": "1bcb5d5078a3bd7240bf50cf3c8a26f4a23b2eecec98994943e8901e11d084f7",
+  "code/src/topological_validation/uncertainty.py": "3ce86a7dbe6dc38d48a6dd7567699e832af3a13324f1ff0a0e01ccf164588882",
+  "code/src/topological_validation/weak_form.py": "979be76fa586ba6d76c2ab61a424f4958addaedd7da46c6c5f7daf174110e2a7",
+  "code/src/topological_validation/wendy_exchange.py": "3c6d061b2a336db9431b92857ef142f6fe973d08b7042af33da544ac951bbbaf",
+  "code/tests/test_fair.py": "2b40e2ac377d62222558720f3a4a351a01ab31a93dcbec5bcbebb60e06f927c7",
+  "code/tests/test_integral.py": "42b4c8f84488d0f6dceec78bb72ac4577bd593994ac5695df81fbebb85dbd416",
+  "code/tests/test_threshold_profile.py": "fe7042c7504e80f752d045a0fa10b5cbb34fe48e99a4117ef0d069926488886b",
+  "notes/pinn-study/comparison.md": "4342b976507a05b3d41ad07948458b920287192ac173a1e4dcbbfc4c21076402",
+  "paper-rework/phase1b/distinguishability.py": "9c7da9766a6c0e689397a1823dcf1c432ab7dd72af15d830eac165bb86223463",
+  "paper-rework/phase2/finite_hill/checks.py": "9d643c5cbc74fad5f584576539c48ccbfad021929dcdf616bb9b7cb7b103918b",
+  "paper-rework/revision/hill/verify.py": "7ef391c27aa31206b7c190d9b5dabaefcd91e021aef4ce4b8b4a6f7022218f53",
+  "paper-rework/revision/v3/matched.py": "b0d231c368f4bbcaacc81cf30a5c1c06fc8506ec8cf377b26c099800173caefb"
+ }
+}
